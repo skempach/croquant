@@ -284,6 +284,13 @@ figcaption { font-size: 14px; color: var(--ink-2); margin-top: 10px; }
 @media print { .guess-options, .guess-score { display: none; } .guess-reveal { display: block; } }
 .button { display: inline-block; padding: 11px 18px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; border-radius: 6px; }
 .button:hover { background: var(--alarm-fill); color: #fff; }
+.email-box { border: 2px solid var(--ink); border-left: 6px solid var(--alarm-fill); border-radius: 6px; padding: 18px 22px; margin: 24px 0; }
+.email-box p { margin: 0 0 10px; }
+.email-box p:last-child { margin-bottom: 0; }
+.email-box-title { font-weight: 700; font-size: 1.15em; }
+.footer-main { display: grid; gap: 14px; align-content: start; }
+.site-footer .footer-contact { font-size: 15px; color: var(--bg); }
+.footer-contact a { font-weight: 600; }
 
 /* ---------- backtest checklist ---------- */
 .checklist-wrap { margin-top: 8px; padding-bottom: 56px; }

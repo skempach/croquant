@@ -134,7 +134,10 @@ chart_show_numbers = "Show the numbers behind this chart"
 chart_download = "Download as CSV"
 
 suggest_button = "Suggest a claim on GitHub"
-suggest_note = "The form opens on GitHub and needs a free GitHub account. Suggestions there are public."
+suggest_note = "Prefer it in public? There is also a form on GitHub (needs a free GitHub account; suggestions there are public):"
+email_title = "Have a strategy you want tested?"
+email_text = "Send it by email: the rule, the numbers claimed for it and where it appeared. Your own strategy is welcome too."
+email_consent = "Say whether it may be published. Nothing sent by email is published without your consent."
 suggest_later = "The suggestion form opens once the site's public repository is live."
 
 # Plural forms (Croatian has one / few / other). Tables go last in TOML.

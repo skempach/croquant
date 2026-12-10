@@ -39,6 +39,7 @@ PUBLIC_PATTERNS = [
 ]
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 EMAIL_OK = re.compile(r"(^|[.+])noreply@|@users\.noreply\.github\.com$|^noreply@anthropic\.com$", re.I)
+PUBLIC_EMAIL = "research@croquant.org"  # the project's own public contact address (allowed in content, never as a commit author)
 
 DATA_EXT = {".pkl", ".pickle", ".parquet", ".feather", ".db", ".sqlite", ".h5", ".hdf5", ".scid", ".npz", ".npy"}
 CSV_MAX_BYTES = 100_000
@@ -99,7 +100,7 @@ def scan_text(text: str, where: str, pats: list[tuple[re.Pattern[str], str, bool
             if rx.search(line):
                 (warn if is_warn else err)(f"{why}: {where}:{i}: {ascii_safe(line.strip()[:100])}")
         for m in EMAIL.finditer(line):
-            if not EMAIL_OK.search(m.group(0)):
+            if not EMAIL_OK.search(m.group(0)) and m.group(0).lower() != PUBLIC_EMAIL:
                 err(f"email address: {where}:{i}: {ascii_safe(m.group(0))}")
 
 

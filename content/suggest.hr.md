@@ -12,6 +12,6 @@ ratio, iznos profita) i poveznica na kojoj svatko može vidjeti tko to tvrdi.
 dobiva [plan testa](/plans/) objavljen prije nego što se išta pokrene, a zatim slučaj s presudom,
 kakva god ona bila.
 
-**Što se ne testira.** Privatni ili plaćeni materijali (tečajevi, plaćene grupe sa signalima, nečija
-privatna strategija) ovdje se ne reproduciraju. Ne testiraju se ni tvrdnje o rezultatima konkretne
+**Što se ne testira.** Plaćeni materijali (tečajevi, plaćene grupe sa signalima) ovdje se ne
+reproduciraju, a nečija privatna strategija objavljuje se samo uz pristanak vlasnika. Ne testiraju se ni tvrdnje o rezultatima konkretne
 osobe: stranica testira ideje, a ne ljude.

@@ -34,7 +34,8 @@ sponsored, and I do not sell signals.
 
 ## Suggest a claim
 
-Seen a strategy or claim you want tested? [Suggest it here](/suggest/).
+Seen a strategy or claim you want tested? Email it to [research@croquant.org](mailto:research@croquant.org)
+or [suggest it here](/suggest/).
 Claims with a clear rule and a public source are the easiest to test.
 
 ## Reusing this work

@@ -9,6 +9,7 @@ defaultContentLanguageInSubdir = false   # English at the root, Croatian under /
 [params]
   author = "skempach"              # pseudonym only, never a real name
   repo = "https://github.com/skempach/croquant"
+  email = "research@croquant.org"  # forwards via Cloudflare Email Routing
 
 [taxonomies]
   failure_mode = "failure-modes"

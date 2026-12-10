@@ -12,6 +12,6 @@ rate, a Sharpe ratio, a profit figure) and a link where anyone can see it being 
 [test plan](/plans/) published before anything is run, and then a case file with the verdict,
 whichever way it goes.
 
-**What is not tested.** Private or paid material (courses, paid signal groups, someone's private
-strategy) is not reproduced here. Claims about a specific person's track record are not tested
+**What is not tested.** Paid material (courses, paid signal groups) is not reproduced here, and a
+private strategy is published only with its owner's consent. Claims about a specific person's track record are not tested
 either: the site tests ideas, not people.

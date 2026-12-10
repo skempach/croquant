@@ -33,7 +33,8 @@ pišem. Nisam povezan ni s jednim brokerom, prop firmom, data providerom ni prod
 
 ## Predloži tvrdnju
 
-Znaš za strategiju ili tvrdnju koju bi trebalo testirati? [Predloži je ovdje](/suggest/).
+Znaš za strategiju ili tvrdnju koju bi trebalo testirati? Pošalji je na [research@croquant.org](mailto:research@croquant.org)
+ili [je predloži ovdje](/suggest/).
 Najlakše je testirati tvrdnje s jasnim pravilom i javnim izvorom.
 
 ## Ponovno korištenje

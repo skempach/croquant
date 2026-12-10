@@ -69,7 +69,10 @@
   </main>
   <footer class="site-footer">
     <div class="wrap footer-grid">
-      {{ partial "disclaimer.html" (dict "short" true) }}
+      <div class="footer-main">
+        {{ partial "disclaimer.html" (dict "short" true) }}
+        {{ with site.Params.email }}<p class="footer-contact">{{ i18n "email_title" }} <a href="mailto:{{ . }}">{{ . }}</a></p>{{ end }}
+      </div>
       <p class="footer-links">
         <a href="{{ "methodology/" | relLangURL }}">{{ i18n "footer_methodology" }}</a>
         <a href="{{ "checklist/" | relLangURL }}">{{ i18n "footer_checklist" }}</a>

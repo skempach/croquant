@@ -135,7 +135,10 @@ chart_show_numbers = "Prikaži brojeve iza ovog grafikona"
 chart_download = "Preuzmi kao CSV"
 
 suggest_button = "Predloži tvrdnju na GitHubu"
-suggest_note = "Obrazac se otvara na GitHubu i traži besplatan GitHub račun. Prijedlozi su tamo javni. Obrazac je na engleskom, ali može se pisati i na hrvatskom."
+suggest_note = "Radije javno? Postoji i obrazac na GitHubu (traži besplatan GitHub račun, prijedlozi su tamo javni; obrazac je na engleskom, ali može se pisati i na hrvatskom):"
+email_title = "Imaš strategiju koju želiš testirati?"
+email_text = "Pošalji je mailom: pravilo, brojeve koji se za nju tvrde i gdje se pojavila. Može i tvoja vlastita strategija."
+email_consent = "Napiši smije li se objaviti. Ništa poslano mailom ne objavljuje se bez tvog pristanka."
 suggest_later = "Obrazac za prijedloge otvara se kad javni repozitorij stranice bude dostupan."
 
 # Plural forms (Croatian has one / few / other). Tables go last in TOML.

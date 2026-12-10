@@ -1,6 +1,13 @@
+{{- with site.Params.email -}}
+<div class="email-box">
+  <p class="email-box-title">{{ i18n "email_title" }}</p>
+  <p>{{ i18n "email_text" }}</p>
+  <p><a class="button" href="mailto:{{ . }}">{{ . }}</a></p>
+  <p class="muted">{{ i18n "email_consent" }}</p>
+</div>
+{{- end -}}
 {{- with site.Params.repo -}}
-<p><a class="button" href="{{ . }}/issues/new?template=claim.yml">{{ i18n "suggest_button" }}</a></p>
-<p class="muted">{{ i18n "suggest_note" }}</p>
+<p class="muted">{{ i18n "suggest_note" }} <a href="{{ . }}/issues/new?template=claim.yml">{{ i18n "suggest_button" }}</a></p>
 {{- else -}}
 <p class="muted">{{ i18n "suggest_later" }}</p>
 {{- end -}}
