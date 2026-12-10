@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 308" role="img" aria-labelledby="mc-year-t mc-year-d">
+<title id="mc-year-t">One year with one MNQ contract: the tradable rule against the look-ahead target</title><desc id="mc-year-d">Range chart. The tradable 2% version has a median year of -$540 and a 69.6% chance of a losing year. The look-ahead versions show a median year of +$7,475 and +$8,981 and never lose, because their target is only known after the close.</desc>
+<text class="legend" x="20" y="26">Box: the middle half of the 10,000 runs. Line: 90% of runs (5th to 95th percentile). Light tick: the median.</text>
+<text class="legend" x="20" y="48">Black: tradable. Red: uses data from later in the day, cannot be traded.</text>
+<text class="axis-title" x="888" y="98" text-anchor="end">Chance of a losing year</text>
+<line class="grid" x1="270.0" x2="270.0" y1="104" y2="246"/>
+<text class="tick" x="270.0" y="266" text-anchor="middle">-$4k</text>
+<line class="grid" x1="326.7" x2="326.7" y1="104" y2="246"/>
+<text class="tick" x="326.7" y="266" text-anchor="middle">-$2k</text>
+<line class="zero" x1="383.3" x2="383.3" y1="104" y2="246"/>
+<text class="tick" x="383.3" y="266" text-anchor="middle">$0</text>
+<line class="grid" x1="440.0" x2="440.0" y1="104" y2="246"/>
+<text class="tick" x="440.0" y="266" text-anchor="middle">+$2k</text>
+<line class="grid" x1="496.7" x2="496.7" y1="104" y2="246"/>
+<text class="tick" x="496.7" y="266" text-anchor="middle">+$4k</text>
+<line class="grid" x1="553.3" x2="553.3" y1="104" y2="246"/>
+<text class="tick" x="553.3" y="266" text-anchor="middle">+$6k</text>
+<line class="grid" x1="610.0" x2="610.0" y1="104" y2="246"/>
+<text class="tick" x="610.0" y="266" text-anchor="middle">+$8k</text>
+<line class="grid" x1="666.7" x2="666.7" y1="104" y2="246"/>
+<text class="tick" x="666.7" y="266" text-anchor="middle">+$10k</text>
+<line class="grid" x1="723.3" x2="723.3" y1="104" y2="246"/>
+<text class="tick" x="723.3" y="266" text-anchor="middle">+$12k</text>
+<line class="grid" x1="780.0" x2="780.0" y1="104" y2="246"/>
+<text class="tick" x="780.0" y="266" text-anchor="middle">+$14k</text>
+<text class="axis-title" x="525.0" y="294" text-anchor="middle">Profit or loss after one year, 1 MNQ contract, after costs</text>
+<text class="row-label" x="20" y="136.0">Tradable rule, 2% stop</text>
+<line class="s1 whisker" x1="320.0" x2="416.7" y1="131.0" y2="131.0"/>
+<rect class="s1 box" x="348.1" y="122.0" width="40.3" height="18" rx="4"><title>Tradable rule, 2% stop (K200), 188 trades a year: p5 -$2,235, median -$540, p95 +$1,177; chance of a losing year 69.6%</title></rect>
+<line class="median" x1="368.0" x2="368.0" y1="124.0" y2="138.0"/>
+<text class="label" x="888" y="136.0" text-anchor="end">69.6%</text>
+<text class="row-label" x="20" y="182.0">Look-ahead target, 2% stop</text>
+<line class="s2 whisker" x1="522.5" x2="677.9" y1="177.0" y2="177.0"/>
+<rect class="s2 box" x="564.6" y="168.0" width="63.8" height="18" rx="4"><title>Look-ahead target, 2% stop (LA-K200), 190 trades a year: p5 +$4,913, median +$7,475, p95 +$10,397; chance of a losing year 0.0%</title></rect>
+<line class="median" x1="595.1" x2="595.1" y1="170.0" y2="184.0"/>
+<text class="label" x="888" y="182.0" text-anchor="end">0.0%</text>
+<text class="row-label" x="20" y="228.0">Look-ahead target, 5% stop</text>
+<line class="s2 whisker" x1="552.6" x2="727.7" y1="223.0" y2="223.0"/>
+<rect class="s2 box" x="603.1" y="214.0" width="70.1" height="18" rx="4"><title>Look-ahead target, 5% stop (LA-K500), 190 trades a year: p5 +$5,973, median +$8,981, p95 +$12,155; chance of a losing year 0.0%</title></rect>
+<line class="median" x1="637.8" x2="637.8" y1="216.0" y2="230.0"/>
+<text class="label" x="888" y="228.0" text-anchor="end">0.0%</text>
+</svg>

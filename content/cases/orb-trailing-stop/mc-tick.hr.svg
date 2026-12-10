@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 308" role="img" aria-labelledby="mc-tick-t mc-tick-d">
+<title id="mc-tick-t">Monte Carlo 55 dana provjerenih tickovima: barovi prema stvarnim tickovima</title><desc id="mc-tick-d">Graf raspona. Uz 10.000 bootstrap uzoraka 55 dana model 1-minutnih barova iznad je nule u svakoj simulaciji. Na stvarnim tickovima prosjek prije troškova leži s obje strane nule, a nakon troškova ispod je nule u 93,6 % simulacija.</desc>
+<text class="legend" x="20" y="26">Kutija: srednja polovina od 10.000 simulacija. Linija: 90 % simulacija (5. do 95. percentil). Svijetla crtica: medijan.</text>
+<text class="legend" x="20" y="48">Svaka simulacija nasumično izvlači 55 od 55 dana, s vraćanjem (seed 20261209).</text>
+<text class="axis-title" x="888" y="98" text-anchor="end">Simulacije iznad nule</text>
+<line class="grid" x1="270.0" x2="270.0" y1="104" y2="246"/>
+<text class="tick" x="270.0" y="266" text-anchor="middle">-4</text>
+<line class="grid" x1="321.0" x2="321.0" y1="104" y2="246"/>
+<text class="tick" x="321.0" y="266" text-anchor="middle">-2</text>
+<line class="zero" x1="372.0" x2="372.0" y1="104" y2="246"/>
+<text class="tick" x="372.0" y="266" text-anchor="middle">0</text>
+<line class="grid" x1="423.0" x2="423.0" y1="104" y2="246"/>
+<text class="tick" x="423.0" y="266" text-anchor="middle">+2</text>
+<line class="grid" x1="474.0" x2="474.0" y1="104" y2="246"/>
+<text class="tick" x="474.0" y="266" text-anchor="middle">+4</text>
+<line class="grid" x1="525.0" x2="525.0" y1="104" y2="246"/>
+<text class="tick" x="525.0" y="266" text-anchor="middle">+6</text>
+<line class="grid" x1="576.0" x2="576.0" y1="104" y2="246"/>
+<text class="tick" x="576.0" y="266" text-anchor="middle">+8</text>
+<line class="grid" x1="627.0" x2="627.0" y1="104" y2="246"/>
+<text class="tick" x="627.0" y="266" text-anchor="middle">+10</text>
+<line class="grid" x1="678.0" x2="678.0" y1="104" y2="246"/>
+<text class="tick" x="678.0" y="266" text-anchor="middle">+12</text>
+<line class="grid" x1="729.0" x2="729.0" y1="104" y2="246"/>
+<text class="tick" x="729.0" y="266" text-anchor="middle">+14</text>
+<line class="grid" x1="780.0" x2="780.0" y1="104" y2="246"/>
+<text class="tick" x="780.0" y="266" text-anchor="middle">+16</text>
+<text class="axis-title" x="525.0" y="294" text-anchor="middle">Prosječno bodova po tradeu kroz 55 tradeova, 10.000 simulacija</text>
+<text class="row-label" x="20" y="136.0">1-minutni barovi, prije troškova</text>
+<line class="s2 whisker" x1="569.7" x2="728.9" y1="131.0" y2="131.0"/>
+<rect class="s2 box" x="612.7" y="122.0" width="65.8" height="18" rx="4"><title>1-minutni barovi, prije troškova: prosjek po tradeu p5 +7,75, medijan +10,75, p95 +14,00 boda; iznad nule u 100,0 % simulacija</title></rect>
+<line class="median" x1="646.0" x2="646.0" y1="124.0" y2="138.0"/>
+<text class="label" x="888" y="136.0" text-anchor="end">100,0 %</text>
+<text class="row-label" x="20" y="182.0">Stvarni tickovi, prije troškova</text>
+<line class="s1 whisker" x1="353.3" x2="399.6" y1="177.0" y2="177.0"/>
+<rect class="s1 box" x="365.3" y="168.0" width="19.1" height="18" rx="4"><title>Stvarni tickovi, prije troškova: prosjek po tradeu p5 -0,73, medijan +0,10, p95 +1,08 boda; iznad nule u 57,6 % simulacija</title></rect>
+<line class="median" x1="374.7" x2="374.7" y1="170.0" y2="184.0"/>
+<text class="label" x="888" y="182.0" text-anchor="end">57,6 %</text>
+<text class="row-label" x="20" y="228.0">Stvarni tickovi, nakon troškova od 2,00 $</text>
+<line class="s1 whisker" x1="327.8" x2="374.1" y1="223.0" y2="223.0"/>
+<rect class="s1 box" x="339.8" y="214.0" width="19.1" height="18" rx="4"><title>Stvarni tickovi, nakon troškova od 2,00 $: prosjek po tradeu p5 -1,73, medijan -0,90, p95 +0,08 boda; iznad nule u 6,4 % simulacija</title></rect>
+<line class="median" x1="349.2" x2="349.2" y1="216.0" y2="230.0"/>
+<text class="label" x="888" y="228.0" text-anchor="end">6,4 %</text>
+</svg>

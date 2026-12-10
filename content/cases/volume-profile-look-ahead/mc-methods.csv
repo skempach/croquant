@@ -1,0 +1,5 @@
+method,final return p5,p25,median,p75,p95,P(profit),source
+Reshuffle the trades (the paper's method),-65%,-51%,-39%,-23%,+7%,7.9%,"monte_carlo.md: K200 on D, MC1 iid (paper method)"
+Reshuffle blocks of 20 trades,-65%,-51%,-38%,-22%,+7%,7.1%,"monte_carlo.md: K200 on D, MC2 block 20"
+Also allow for luck in the sample,-70%,-54%,-39%,-17%,+28%,13.7%,"monte_carlo.md: K200 on D, MC3 edge uncertainty"
+No edge: gross average set to 0,-63%,-49%,-36%,-19%,+12%,9.2%,"monte_carlo.md: K200 on D, MC4 null (no gross edge)"

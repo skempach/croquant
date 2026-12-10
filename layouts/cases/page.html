@@ -1,0 +1,67 @@
+{{ define "main" }}
+{{ $v := index hugo.Data.verdicts .Params.verdict }}
+<article class="case">
+  <header class="steel band">
+    <div class="wrap">
+      <p class="crumb"><a href="{{ "cases/" | relLangURL }}">{{ i18n "case_crumb" }}</a> / {{ .Params.market }}</p>
+      <div class="head-grid">
+        <h1>{{ .Title }}</h1>
+        <p class="lede">{{ .Params.verdict_line }}</p>
+      </div>
+
+      <div class="console">
+        <div class="readout state-{{ $v.class }}">
+          {{ partial "verdict-badge.html" .Params.verdict }}
+          {{ with .Params.readout }}
+          <div>
+            <div class="readout-value">{{ .value }}</div>
+            <div class="readout-label">{{ .label }}</div>
+          </div>
+          {{ end }}
+        </div>
+        <ul class="strips">
+          <li class="strip claim"><span class="strip-label">{{ i18n "claim_tested" }}</span><span class="strip-note">{{ .Params.claim }}</span></li>
+          {{ range .Params.figures }}
+          <li class="strip{{ if .alarm }} alarm{{ end }}">
+            <span class="strip-label">{{ .label }}</span>
+            <span class="strip-value">{{ .value }}</span>
+            <span class="strip-note">{{ .note }}</span>
+          </li>
+          {{ end }}
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap case-layout">
+    <div class="prose case-prose">
+      {{ partial "disclaimer.html" (dict "short" false) }}
+      {{ .Content }}
+    </div>
+
+    <aside class="rail" aria-label="{{ i18n "case_facts" }}">
+      <dl class="facts">
+        <div><dt>{{ i18n "fact_source" }}</dt><dd>{{ with .Params.source }}{{ if .url }}<a href="{{ .url }}" rel="nofollow noopener">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}{{ with .note }} <span class="muted">({{ . }})</span>{{ end }}{{ end }}</dd></div>
+        <div><dt>{{ i18n "fact_data" }}</dt><dd>{{ .Params.data }}</dd></div>
+        <div><dt>{{ i18n "fact_prereg" }}</dt><dd>
+          {{- $p := .Params.preregistration -}}
+          {{- if eq $p.status "public" }}{{ i18n "prereg_public" }}{{ with $p.link }} (<a href="{{ . }}">{{ i18n "prereg_plan" }}</a>){{ end -}}
+          {{- else if eq $p.status "internal" }}{{ i18n "prereg_internal" }} (<a href="{{ "methodology/#preregistration" | relLangURL }}">{{ i18n "prereg_internal_link" }}</a>){{- else }}{{ i18n "prereg_none" }}{{ end -}}
+          {{- with $p.date }}, {{ partial "date.html" . }}{{ end -}}{{- with $p.note }}. {{ . }}{{ end -}}
+        </dd></div>
+        <div><dt>{{ i18n "fact_tested" }}</dt><dd>{{ with .Params.tested }}{{ partial "date.html" . }}{{ end }}</dd></div>
+        <div><dt>{{ i18n "fact_trials" }}</dt><dd>{{ .Params.trials }}</dd></div>
+        <div><dt>{{ i18n "fact_failure_mode" }}</dt><dd>{{ range $i, $t := .GetTerms "failure-modes" }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ else }}{{ i18n "none" }}{{ end }}</dd></div>
+        <div><dt>{{ i18n "fact_code" }}</dt><dd>{{ with .Params.code_path }}{{ with site.Params.repo }}<a href="{{ . }}/tree/main/{{ $.Params.code_path }}">{{ $.Params.code }}</a>{{ else }}{{ $.Params.code }} {{ i18n "code_link_later" }}{{ end }}{{ else }}{{ .Params.code }}{{ end }}</dd></div>
+        <div><dt>{{ i18n "fact_published" }}</dt><dd>{{ partial "date.html" .Date }}</dd></div>
+      </dl>
+      {{ if .Params.toc }}
+      <nav class="toc" aria-label="{{ i18n "toc_aria" }}">
+        <p class="toc-title">{{ i18n "toc_title" }}</p>
+        {{ .TableOfContents }}
+      </nav>
+      {{ end }}
+    </aside>
+  </div>
+</article>
+{{ end }}

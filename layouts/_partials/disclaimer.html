@@ -1,0 +1,7 @@
+{{- if .short -}}
+<p class="disclaimer-short" data-disclaimer>{{ i18n "disclaimer_short" }}</p>
+{{- else -}}
+<aside class="disclaimer-box" data-disclaimer>
+  <strong>{{ i18n "disclaimer_long_strong" }}</strong> {{ i18n "disclaimer_long_text" }} <a href="{{ "disclaimer/" | relLangURL }}">{{ i18n "disclaimer_full" }}</a>
+</aside>
+{{- end -}}

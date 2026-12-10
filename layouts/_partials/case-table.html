@@ -1,0 +1,13 @@
+{{- /* Usage: partial "case-table.html" .Pages  - one console strip per case file */ -}}
+{{- range . -}}
+<a class="case-strip" href="{{ .RelPermalink }}">
+  {{ partial "verdict-badge.html" .Params.verdict }}
+  <span>
+    <span class="case-strip-title">{{ .Title }}</span>
+    <span class="case-strip-claim">{{ .Params.market }}. {{ range $i, $t := .GetTerms "failure-modes" }}{{ if $i }}, {{ end }}{{ $t.LinkTitle }}{{ end }}{{ with .Params.tested }}. {{ i18n "tested_prefix" }} {{ partial "month-year.html" . }}{{ end }}</span>
+  </span>
+  {{- with .Params.readout -}}
+  <span class="case-strip-figure"><b>{{ .value }}</b><span>{{ .label }}</span></span>
+  {{- end -}}
+</a>
+{{- end -}}

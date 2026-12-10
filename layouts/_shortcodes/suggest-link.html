@@ -1,0 +1,6 @@
+{{- with site.Params.repo -}}
+<p><a class="button" href="{{ . }}/issues/new?template=claim.yml">{{ i18n "suggest_button" }}</a></p>
+<p class="muted">{{ i18n "suggest_note" }}</p>
+{{- else -}}
+<p class="muted">{{ i18n "suggest_later" }}</p>
+{{- end -}}

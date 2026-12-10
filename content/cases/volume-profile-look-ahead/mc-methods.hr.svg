@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 332" role="img" aria-labelledby="mc-methods-t mc-methods-d">
+<title id="mc-methods-t">Pravilo za trgovanje kroz četiri Monte Carlo metode</title><desc id="mc-methods-d">Graf raspona. Uz verziju sa stopom od 2 % svaka metoda daje medijan gubitka između 36 % i 39 % i vjerojatnost profita između 7,1 % i 13,7 %. Simulacija bez edgea izgleda isto kao ostale.</desc>
+<text class="legend" x="20" y="26">Kutija: srednja polovina od 10.000 simulacija. Linija: 90 % simulacija (5. do 95. percentil). Svijetla crtica: medijan.</text>
+<text class="axis-title" x="888" y="76" text-anchor="end">Vjerojatnost profita</text>
+<line class="grid" x1="330.0" x2="330.0" y1="82" y2="270"/>
+<text class="tick" x="330.0" y="290" text-anchor="middle">-80 %</text>
+<line class="grid" x1="405.0" x2="405.0" y1="82" y2="270"/>
+<text class="tick" x="405.0" y="290" text-anchor="middle">-60 %</text>
+<line class="grid" x1="480.0" x2="480.0" y1="82" y2="270"/>
+<text class="tick" x="480.0" y="290" text-anchor="middle">-40 %</text>
+<line class="grid" x1="555.0" x2="555.0" y1="82" y2="270"/>
+<text class="tick" x="555.0" y="290" text-anchor="middle">-20 %</text>
+<line class="zero" x1="630.0" x2="630.0" y1="82" y2="270"/>
+<text class="tick" x="630.0" y="290" text-anchor="middle">0</text>
+<line class="grid" x1="705.0" x2="705.0" y1="82" y2="270"/>
+<text class="tick" x="705.0" y="290" text-anchor="middle">+20 %</text>
+<line class="grid" x1="780.0" x2="780.0" y1="82" y2="270"/>
+<text class="tick" x="780.0" y="290" text-anchor="middle">+40 %</text>
+<text class="axis-title" x="555.0" y="318" text-anchor="middle">Konačni povrat nakon 420 tradeova, uz rizik od 2 % po tradeu</text>
+<text class="row-label" x="20" y="114.0">Miješanje tradeova (metoda iz rada)</text>
+<line class="s1 whisker" x1="386.2" x2="656.2" y1="109.0" y2="109.0"/>
+<rect class="s1 box" x="438.8" y="100.0" width="105.0" height="18" rx="4"><title>Miješanje tradeova (metoda iz rada) (MC1 iid (paper method)): konačni povrat p5 -65 %, medijan -39 %, p95 +7 %; vjerojatnost profita 7,9 %</title></rect>
+<line class="median" x1="483.8" x2="483.8" y1="102.0" y2="116.0"/>
+<text class="label" x="888" y="114.0" text-anchor="end">7,9 %</text>
+<text class="row-label" x="20" y="160.0">Miješanje blokova od 20 tradeova</text>
+<line class="s1 whisker" x1="386.2" x2="656.2" y1="155.0" y2="155.0"/>
+<rect class="s1 box" x="438.8" y="146.0" width="108.8" height="18" rx="4"><title>Miješanje blokova od 20 tradeova (MC2 block 20): konačni povrat p5 -65 %, medijan -38 %, p95 +7 %; vjerojatnost profita 7,1 %</title></rect>
+<line class="median" x1="487.5" x2="487.5" y1="148.0" y2="162.0"/>
+<text class="label" x="888" y="160.0" text-anchor="end">7,1 %</text>
+<text class="row-label" x="20" y="206.0">Uz to i sreća u uzorku</text>
+<line class="s1 whisker" x1="367.5" x2="735.0" y1="201.0" y2="201.0"/>
+<rect class="s1 box" x="427.5" y="192.0" width="138.8" height="18" rx="4"><title>Uz to i sreća u uzorku (MC3 edge uncertainty): konačni povrat p5 -70 %, medijan -39 %, p95 +28 %; vjerojatnost profita 13,7 %</title></rect>
+<line class="median" x1="483.8" x2="483.8" y1="194.0" y2="208.0"/>
+<text class="label" x="888" y="206.0" text-anchor="end">13,7 %</text>
+<text class="row-label" x="20" y="252.0">Bez edgea: bruto prosjek na 0</text>
+<line class="s1 whisker" x1="393.8" x2="675.0" y1="247.0" y2="247.0"/>
+<rect class="s1 box" x="446.2" y="238.0" width="112.5" height="18" rx="4"><title>Bez edgea: bruto prosjek na 0 (MC4 null (no gross edge)): konačni povrat p5 -63 %, medijan -36 %, p95 +12 %; vjerojatnost profita 9,2 %</title></rect>
+<line class="median" x1="495.0" x2="495.0" y1="240.0" y2="254.0"/>
+<text class="label" x="888" y="252.0" text-anchor="end">9,2 %</text>
+</svg>

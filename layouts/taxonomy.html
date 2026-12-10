@@ -1,0 +1,16 @@
+{{ define "main" }}
+<header class="steel band">
+  <div class="wrap"><h1 style="margin:0">{{ .Title }}</h1><div class="lede" style="margin-top:14px">{{ .Content }}</div></div>
+</header>
+<div class="wrap">
+  <div class="legend-grid" style="margin-top:32px">
+  {{ range .Pages }}
+    <section class="mode">
+      <h2 style="margin-top:0.6em"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+      {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+      <p class="muted">{{ i18n "case_files_count" (len .Pages) }}</p>
+    </section>
+  {{ end }}
+  </div>
+</div>
+{{ end }}

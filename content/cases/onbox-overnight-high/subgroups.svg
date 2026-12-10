@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-labelledby="subgroups-t subgroups-d">
+<title id="subgroups-t">Edge over a random level, all sessions and 22 subgroups, with 95% intervals</title><desc id="subgroups-d">Interval chart. The pre-registered test shows +0.7 points with an interval of -1.4 to +2.5. Of 22 subgroups only one interval stays above zero (gap away from the target, +0.4 to +13.0); about one in 22 would by chance. None reaches the +5 points the plan required.</desc>
+<text class="legend" x="20" y="26">Dot: edge measured. Line: 95% interval from 2,000 bootstrap resamples.</text>
+<text class="legend" x="20" y="48">Red: the one subgroup whose interval stays above zero.</text>
+<text class="axis-title" x="888" y="98" text-anchor="end">Edge</text>
+<line class="grid" x1="290.0" x2="290.0" y1="104" y2="1038"/>
+<text class="tick" x="290.0" y="1058" text-anchor="middle">-15</text>
+<line class="grid" x1="364.3" x2="364.3" y1="104" y2="1038"/>
+<text class="tick" x="364.3" y="1058" text-anchor="middle">-10</text>
+<line class="grid" x1="438.6" x2="438.6" y1="104" y2="1038"/>
+<text class="tick" x="438.6" y="1058" text-anchor="middle">-5</text>
+<line class="zero" x1="512.9" x2="512.9" y1="104" y2="1038"/>
+<text class="tick" x="512.9" y="1058" text-anchor="middle">0</text>
+<line class="grid" x1="587.1" x2="587.1" y1="104" y2="1038"/>
+<text class="tick" x="587.1" y="1058" text-anchor="middle">+5</text>
+<line class="grid" x1="661.4" x2="661.4" y1="104" y2="1038"/>
+<text class="tick" x="661.4" y="1058" text-anchor="middle">+10</text>
+<line class="grid" x1="735.7" x2="735.7" y1="104" y2="1038"/>
+<text class="tick" x="735.7" y="1058" text-anchor="middle">+15</text>
+<line class="grid" x1="810.0" x2="810.0" y1="104" y2="1038"/>
+<text class="tick" x="810.0" y="1058" text-anchor="middle">+20</text>
+<line class="axis" x1="587.1" x2="587.1" y1="104" y2="1038" stroke-dasharray="5 4" stroke-width="1.5"/>
+<text class="tick" x="593.1" y="98">+5 pp needed</text>
+<text class="axis-title" x="550.0" y="1086" text-anchor="middle">Edge over a random level at the same distance (percentage points)</text>
+<text class="row-label" x="20" y="128.0">All sessions (the pre-registered test)</text>
+<line class="s1 whisker" x1="492.1" x2="550.0" y1="123.0" y2="123.0"/>
+<circle class="s1" cx="523.3" cy="123.0" r="5.5"><title>All sessions (the pre-registered test), 1102 sessions: edge +0.7 pp, 95% interval -1.4 to +2.5, p 0.3008</title></circle>
+<text class="label" x="888" y="128.0" text-anchor="end">+0.7 pp</text>
+<text class="row-label" x="20" y="158" font-weight="600">Box width</text>
+<text class="row-label" x="20" y="188.0">Narrow (under 105 pts)</text>
+<line class="s1 whisker" x1="438.6" x2="569.3" y1="183.0" y2="183.0"/>
+<circle class="s1" cx="502.5" cy="183.0" r="5.5"><title>Narrow (under 105 pts), 365 sessions: edge -0.7 pp, 95% interval -5.0 to +3.8, p 0.5847</title></circle>
+<text class="label" x="888" y="188.0" text-anchor="end">-0.7 pp</text>
+<text class="row-label" x="20" y="218.0">Middle</text>
+<line class="s1 whisker" x1="456.4" x2="566.3" y1="213.0" y2="213.0"/>
+<circle class="s1" cx="514.3" cy="213.0" r="5.5"><title>Middle, 369 sessions: edge +0.1 pp, 95% interval -3.8 to +3.6, p 0.5312</title></circle>
+<text class="label" x="888" y="218.0" text-anchor="end">+0.1 pp</text>
+<text class="row-label" x="20" y="248.0">Wide (168 pts or more)</text>
+<line class="s1 whisker" x1="483.1" x2="605.0" y1="243.0" y2="243.0"/>
+<circle class="s1" cx="550.0" cy="243.0" r="5.5"><title>Wide (168 pts or more), 368 sessions: edge +2.5 pp, 95% interval -2.0 to +6.2, p 0.1384</title></circle>
+<text class="label" x="888" y="248.0" text-anchor="end">+2.5 pp</text>
+<text class="row-label" x="20" y="278" font-weight="600">Box width / ATR</text>
+<text class="row-label" x="20" y="308.0">Low (under 0.42)</text>
+<line class="s1 whisker" x1="457.9" x2="590.1" y1="303.0" y2="303.0"/>
+<circle class="s1" cx="523.3" cy="303.0" r="5.5"><title>Low (under 0.42), 367 sessions: edge +0.7 pp, 95% interval -3.7 to +5.2, p 0.3743</title></circle>
+<text class="label" x="888" y="308.0" text-anchor="end">+0.7 pp</text>
+<text class="row-label" x="20" y="338.0">Middle</text>
+<line class="s1 whisker" x1="490.6" x2="593.1" y1="333.0" y2="333.0"/>
+<circle class="s1" cx="539.6" cy="333.0" r="5.5"><title>Middle, 367 sessions: edge +1.8 pp, 95% interval -1.5 to +5.4, p 0.1374</title></circle>
+<text class="label" x="888" y="338.0" text-anchor="end">+1.8 pp</text>
+<text class="row-label" x="20" y="368.0">High (0.61 or more)</text>
+<line class="s1 whisker" x1="437.1" x2="558.9" y1="363.0" y2="363.0"/>
+<circle class="s1" cx="505.4" cy="363.0" r="5.5"><title>High (0.61 or more), 368 sessions: edge -0.5 pp, 95% interval -5.1 to +3.1, p 0.6717</title></circle>
+<text class="label" x="888" y="368.0" text-anchor="end">-0.5 pp</text>
+<text class="row-label" x="20" y="398" font-weight="600">Day of week</text>
+<text class="row-label" x="20" y="428.0">Monday</text>
+<line class="s1 whisker" x1="508.4" x2="665.9" y1="423.0" y2="423.0"/>
+<circle class="s1" cx="590.1" cy="423.0" r="5.5"><title>Monday, 203 sessions: edge +5.2 pp, 95% interval -0.3 to +10.3, p 0.0320</title></circle>
+<text class="label" x="888" y="428.0" text-anchor="end">+5.2 pp</text>
+<text class="row-label" x="20" y="458.0">Tuesday</text>
+<line class="s1 whisker" x1="459.4" x2="618.3" y1="453.0" y2="453.0"/>
+<circle class="s1" cx="539.6" cy="453.0" r="5.5"><title>Tuesday, 229 sessions: edge +1.8 pp, 95% interval -3.6 to +7.1, p 0.2699</title></circle>
+<text class="label" x="888" y="458.0" text-anchor="end">+1.8 pp</text>
+<text class="row-label" x="20" y="488.0">Wednesday</text>
+<line class="s1 whisker" x1="481.7" x2="642.1" y1="483.0" y2="483.0"/>
+<circle class="s1" cx="567.8" cy="483.0" r="5.5"><title>Wednesday, 229 sessions: edge +3.7 pp, 95% interval -2.1 to +8.7, p 0.1104</title></circle>
+<text class="label" x="888" y="488.0" text-anchor="end">+3.7 pp</text>
+<text class="row-label" x="20" y="518.0">Thursday</text>
+<line class="s1 whisker" x1="401.4" x2="563.4" y1="513.0" y2="513.0"/>
+<circle class="s1" cx="480.2" cy="513.0" r="5.5"><title>Thursday, 224 sessions: edge -2.2 pp, 95% interval -7.5 to +3.4, p 0.7541</title></circle>
+<text class="label" x="888" y="518.0" text-anchor="end">-2.2 pp</text>
+<text class="row-label" x="20" y="548.0">Friday</text>
+<line class="s1 whisker" x1="349.4" x2="518.8" y1="543.0" y2="543.0"/>
+<circle class="s1" cx="440.1" cy="543.0" r="5.5"><title>Friday, 217 sessions: edge -4.9 pp, 95% interval -11.0 to +0.4, p 0.9645</title></circle>
+<text class="label" x="888" y="548.0" text-anchor="end">-4.9 pp</text>
+<text class="row-label" x="20" y="578" font-weight="600">News</text>
+<text class="row-label" x="20" y="608.0">08:30 release day</text>
+<line class="s1 whisker" x1="429.7" x2="584.2" y1="603.0" y2="603.0"/>
+<circle class="s1" cx="517.3" cy="603.0" r="5.5"><title>08:30 release day, 190 sessions: edge +0.3 pp, 95% interval -5.6 to +4.8, p 0.5332</title></circle>
+<text class="label" x="888" y="608.0" text-anchor="end">+0.3 pp</text>
+<text class="row-label" x="20" y="638.0">FOMC day</text>
+<line class="s1 whisker" x1="383.6" x2="802.6" y1="633.0" y2="633.0"/>
+<circle class="s1" cx="602.0" cy="633.0" r="5.5"><title>FOMC day, 30 sessions: edge +6.0 pp, 95% interval -8.7 to +19.5, p 0.2139</title></circle>
+<text class="label" x="888" y="638.0" text-anchor="end">+6.0 pp</text>
+<text class="row-label" x="20" y="668.0">No event</text>
+<line class="s1 whisker" x1="489.1" x2="557.4" y1="663.0" y2="663.0"/>
+<circle class="s1" cx="521.8" cy="663.0" r="5.5"><title>No event, 885 sessions: edge +0.6 pp, 95% interval -1.6 to +3.0, p 0.2819</title></circle>
+<text class="label" x="888" y="668.0" text-anchor="end">+0.6 pp</text>
+<text class="row-label" x="20" y="698" font-weight="600">Gap from prior close / ATR</text>
+<text class="row-label" x="20" y="728.0">Down (under -0.09)</text>
+<line class="s1 whisker" x1="437.1" x2="561.9" y1="723.0" y2="723.0"/>
+<circle class="s1" cx="506.9" cy="723.0" r="5.5"><title>Down (under -0.09), 367 sessions: edge -0.4 pp, 95% interval -5.1 to +3.3, p 0.6317</title></circle>
+<text class="label" x="888" y="728.0" text-anchor="end">-0.4 pp</text>
+<text class="row-label" x="20" y="758.0">Middle</text>
+<line class="s1 whisker" x1="477.2" x2="607.9" y1="753.0" y2="753.0"/>
+<circle class="s1" cx="538.1" cy="753.0" r="5.5"><title>Middle, 367 sessions: edge +1.7 pp, 95% interval -2.4 to +6.4, p 0.1914</title></circle>
+<text class="label" x="888" y="758.0" text-anchor="end">+1.7 pp</text>
+<text class="row-label" x="20" y="788.0">Up (0.19 or more)</text>
+<line class="s1 whisker" x1="475.7" x2="567.8" y1="783.0" y2="783.0"/>
+<circle class="s1" cx="523.3" cy="783.0" r="5.5"><title>Up (0.19 or more), 368 sessions: edge +0.7 pp, 95% interval -2.5 to +3.7, p 0.3503</title></circle>
+<text class="label" x="888" y="788.0" text-anchor="end">+0.7 pp</text>
+<text class="row-label" x="20" y="818" font-weight="600">Gap direction</text>
+<text class="row-label" x="20" y="848.0">Toward the target</text>
+<line class="s1 whisker" x1="469.8" x2="532.2" y1="843.0" y2="843.0"/>
+<circle class="s1" cx="503.9" cy="843.0" r="5.5"><title>Toward the target, 887 sessions: edge -0.6 pp, 95% interval -2.9 to +1.3, p 0.7696</title></circle>
+<text class="label" x="888" y="848.0" text-anchor="end">-0.6 pp</text>
+<text class="row-label" x="20" y="878.0">Away from the target</text>
+<line class="s2 whisker" x1="518.8" x2="706.0" y1="873.0" y2="873.0"/>
+<circle class="s2" cx="610.9" cy="873.0" r="5.5"><title>Away from the target, 212 sessions: edge +6.6 pp, 95% interval +0.4 to +13.0, p 0.0205</title></circle>
+<text class="label" x="888" y="878.0" text-anchor="end">+6.6 pp</text>
+<text class="row-label" x="20" y="908" font-weight="600">Where the open sits</text>
+<text class="row-label" x="20" y="938.0">Upper half, 0.5 to 0.75</text>
+<line class="s1 whisker" x1="481.7" x2="627.3" y1="933.0" y2="933.0"/>
+<circle class="s1" cx="557.4" cy="933.0" r="5.5"><title>Upper half, 0.5 to 0.75, 247 sessions: edge +3.0 pp, 95% interval -2.1 to +7.7, p 0.1179</title></circle>
+<text class="label" x="888" y="938.0" text-anchor="end">+3.0 pp</text>
+<text class="row-label" x="20" y="968.0">Upper half, 0.75 to 1.0</text>
+<line class="s1 whisker" x1="472.7" x2="557.4" y1="963.0" y2="963.0"/>
+<circle class="s1" cx="515.8" cy="963.0" r="5.5"><title>Upper half, 0.75 to 1.0, 362 sessions: edge +0.2 pp, 95% interval -2.7 to +3.0, p 0.4413</title></circle>
+<text class="label" x="888" y="968.0" text-anchor="end">+0.2 pp</text>
+<text class="row-label" x="20" y="998.0">Lower half, 0.25 to 0.5</text>
+<line class="s1 whisker" x1="420.7" x2="603.5" y1="993.0" y2="993.0"/>
+<circle class="s1" cx="508.4" cy="993.0" r="5.5"><title>Lower half, 0.25 to 0.5, 250 sessions: edge -0.3 pp, 95% interval -6.2 to +6.1, p 0.5252</title></circle>
+<text class="label" x="888" y="998.0" text-anchor="end">-0.3 pp</text>
+<text class="row-label" x="20" y="1028.0">Lower half, 0 to 0.25</text>
+<line class="s1 whisker" x1="432.6" x2="576.7" y1="1023.0" y2="1023.0"/>
+<circle class="s1" cx="511.4" cy="1023.0" r="5.5"><title>Lower half, 0 to 0.25, 243 sessions: edge -0.1 pp, 95% interval -5.4 to +4.3, p 0.5607</title></circle>
+<text class="label" x="888" y="1028.0" text-anchor="end">-0.1 pp</text>
+</svg>

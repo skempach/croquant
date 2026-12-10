@@ -1,0 +1,101 @@
+# "Check your own backtest". Every example must quote a number already published in the linked case file.
+# question_hr / why_hr / example_hr: the Croatian text; tools/check_site.py checks the numbers match.
+[[q]]
+id = "look-ahead"
+question = "Does any entry, exit or target use a price that is only known later?"
+why = "Today's high, today's final volume profile, the closing price: a rule that peeks at them can look brilliant and be impossible to trade. Check every input against the moment the order would be sent."
+example = "A volume profile rule made +19.83 points per trade with a target that needed data from later in the day, and lost 1.45 points with the target it could actually know."
+question_hr = "Koristi li ijedan ulaz, izlaz ili target cijenu koja je poznata tek kasnije?"
+why_hr = "Današnji high, današnji konačni volume profile, close: pravilo koje viri u njih može izgledati briljantno, a biti nemoguće za trading. Provjeri svaki ulazni podatak u odnosu na trenutak u kojem bi nalog bio poslan."
+example_hr = "Pravilo s volume profileom zarađivalo je +19,83 boda po tradeu s targetom kojem su trebali podaci iz kasnijeg dijela dana, a gubilo 1,45 boda s targetom koji je zaista moglo znati."
+link = "/cases/volume-profile-look-ahead/"
+
+[[q]]
+id = "base-rate"
+question = "Have you compared your hit rate with random levels at the same distance?"
+why = "A level close to the open gets hit most days, whatever it is called. A hit rate only means something next to the rate a random level at the same distance would get."
+example = "The overnight high was touched 79.4% of the time. Random levels at the same distance were touched 79.0% of the time."
+question_hr = "Je li hit rate uspoređen s random razinama na istoj udaljenosti?"
+why_hr = "Razina blizu otvaranja bude pogođena većinu dana, kako god se zvala. Hit rate znači nešto tek uz postotak koji bi postigla random razina na istoj udaljenosti."
+example_hr = "Overnight high bio je dotaknut u 79,4 % slučajeva. Random razine na istoj udaljenosti bile su dotaknute u 79,0 % slučajeva."
+link = "/cases/onbox-overnight-high/"
+
+[[q]]
+id = "bar-resolution"
+question = "Could price hit your stop and come back inside one bar?"
+why = "A bar shows four prices, not the path between them. With stops a few points away, the backtest has to guess that path. Re-run the same rules on tick data, even for a few weeks."
+example = "1-minute bars added 10.64 points per trade to a 5-point trailing stop. On real ticks it made 0.12 points before costs."
+question_hr = "Može li cijena pogoditi tvoj stop i vratiti se unutar jednog bara?"
+why_hr = "Bar pokazuje četiri cijene, a ne putanju između njih. Uz stopove nekoliko bodova daleko, backtest mora nagađati tu putanju. Ponovno pokreni ista pravila na tick podacima, makar i za nekoliko tjedana."
+example_hr = "1-minutni barovi dodali su 10,64 boda po tradeu trailing stopu od 5 bodova. Na stvarnim tickovima zarađivao je 0,12 boda prije troškova."
+link = "/cases/orb-trailing-stop/"
+
+[[q]]
+id = "drift"
+question = "Would simply buying at the same time every day do as well?"
+why = "Index futures have drifted upward for years. A long-biased rule can look good just by holding through that drift."
+example = "Buying MNQ at 09:45 every day and holding to the close made +$4.24 a day. The breakout's long trades rode that drift; its short trades fought it."
+question_hr = "Bi li obična kupnja u isto vrijeme svaki dan prošla jednako dobro?"
+why_hr = "Index futuresi godinama rastu. Pravilo sklono long pozicijama može izgledati dobro samo zato što drži poziciju kroz taj rast."
+example_hr = "Kupnja MNQ-a u 09:45 svaki dan i držanje do zatvaranja zarađivala je +4,24 $ dnevno. Long tradeovi breakouta jahali su na tom rastu; short tradeovi su mu se suprotstavljali."
+link = "/cases/orb-trailing-stop/"
+
+[[q]]
+id = "count"
+question = "How many versions did you try before this one?"
+why = "Count every stop size, filter, session and market you looked at. The best of many tries looks good by chance alone, and the more tries, the higher the bar should be."
+example = "The best of 32 measurable breakout versions reached t = 2.21, which is about what picking the best of that many gives by chance."
+question_hr = "Koliko je verzija isprobano prije ove?"
+why_hr = "Prebroji svaku veličinu stopa, filtar, sesiju i tržište koje je gledano. Najbolji od mnogo pokušaja izgleda dobro i samo zbog slučaja, a što je više pokušaja, to bi prag trebao biti viši."
+example_hr = "Najbolja od 32 mjerljive verzije breakouta dosegnula je t = 2,21, što je otprilike ono što izbor najboljeg od toliko verzija daje slučajno."
+link = "/methodology/#multiple-testing"
+
+[[q]]
+id = "sealed"
+question = "Did you test the final rules once, on years you had never looked at?"
+why = "Rules chosen on the same data they are judged on always look better than they are. Keep the most recent years sealed, and open them once, only for a rule that already passed."
+example = "None of the 12 volume profile versions passed on 2019 to 2022, so the sealed years 2023 to 2026 were never opened."
+question_hr = "Jesu li konačna pravila testirana jednom, na godinama koje nikad nisu gledane?"
+why_hr = "Pravila izabrana na istim podacima na kojima se ocjenjuju uvijek izgledaju bolje nego što jesu. Najnovije godine drži zapečaćene i otvori ih jednom, samo za pravilo koje je već prošlo."
+example_hr = "Nijedna od 12 verzija s volume profileom nije prošla na razdoblju 2019. do 2022., pa zapečaćene godine 2023. do 2026. nikad nisu otvorene."
+link = "/methodology/#split"
+
+[[q]]
+id = "costs"
+question = "Does it still make money with double the slippage you expect?"
+why = "Stop orders in fast markets often fill a tick or two worse than planned. An edge that disappears at two ticks of slippage was never an edge for a retail trader."
+example = "The volume profile test charged 1.25 points per round trip and checked a 2.50-point stress case; the breakout test used $2.00 and $3.00 per trade."
+question_hr = "Zarađuje li i dalje uz dvostruko veći slippage od očekivanog?"
+why_hr = "Stop nalozi na brzim tržištima često dobiju fill tick ili dva lošije od planiranog. Edge koji nestane uz dva ticka slippagea nikad nije bio edge za malog tradera."
+example_hr = "Test volume profilea naplaćivao je 1,25 boda po round tripu i provjerio stres scenarij od 2,50 boda; test breakouta koristio je 2,00 $ i 3,00 $ po tradeu."
+link = "/methodology/#costs"
+
+[[q]]
+id = "fills"
+question = "When one bar touches both your stop and your target, which does your backtest assume came first?"
+why = "Assuming the target came first quietly turns losses into wins. The honest default is the worse outcome: the stop."
+example = "In the volume profile test, when one 1-minute bar touched both the stop and the target, the stop was assumed first."
+question_hr = "Kad isti bar dotakne i stop i target, što tvoj backtest pretpostavlja da je došlo prvo?"
+why_hr = "Pretpostavka da je target bio prvi tiho pretvara gubitke u dobitke. Pošten zadani izbor je lošiji ishod: stop."
+example_hr = "U testu volume profilea, kad je isti 1-minutni bar dotaknuo i stop i target, pretpostavljeno je da je stop bio prvi."
+link = "/cases/volume-profile-look-ahead/"
+
+[[q]]
+id = "power"
+question = "Are there enough trades to tell a small edge from noise?"
+why = "A few dozen trades can make almost any rule look good or bad. Work out in advance how many trades it would take to see the edge you hope for."
+example = "In the volume profile test, a version needed at least 100 trades before it could pass at all."
+question_hr = "Ima li dovoljno tradeova da se mali edge razlikuje od šuma?"
+why_hr = "Nekoliko desetaka tradeova može gotovo svako pravilo učiniti dobrim ili lošim. Unaprijed izračunaj koliko bi tradeova trebalo da se vidi edge kojem se nadaš."
+example_hr = "U testu volume profilea verzija je trebala barem 100 tradeova prije nego što je uopće mogla proći."
+link = "/methodology/#power"
+
+[[q]]
+id = "stable"
+question = "Does it make money in most years, or does one good year carry it?"
+why = "A result driven by one unusual year is a story about that year, not about the rule."
+example = "The volume profile rule's main version lost in 2019, 2020 and 2021 and made +0.6 points per trade in 2022."
+question_hr = "Zarađuje li u većini godina ili ga nosi jedna dobra godina?"
+why_hr = "Rezultat koji pokreće jedna neobična godina priča je o toj godini, a ne o pravilu."
+example_hr = "Glavna verzija pravila s volume profileom gubila je 2019., 2020. i 2021., a zaradila +0,6 boda po tradeu 2022."
+link = "/cases/volume-profile-look-ahead/"

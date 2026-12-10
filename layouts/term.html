@@ -1,0 +1,13 @@
+{{ define "main" }}
+<header class="steel band">
+  <div class="wrap">
+    <p class="crumb"><a href="{{ "failure-modes/" | relLangURL }}">{{ i18n "failure_modes_crumb" }}</a></p>
+    <h1>{{ .Title }}</h1>
+    <div class="prose">{{ .Content }}</div>
+  </div>
+</header>
+<div class="wrap">
+  <h2>{{ i18n "term_cases_title" }}</h2>
+  <div class="strips case-list">{{ partial "case-table.html" .Pages.ByDate.Reverse }}</div>
+</div>
+{{ end }}

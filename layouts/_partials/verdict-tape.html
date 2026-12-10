@@ -1,0 +1,21 @@
+{{- /* Bloomberg-style strip of the site's own readings: one pill per case file, newest first. */ -}}
+{{- $page := . -}}
+{{- $cases := where site.RegularPages "Section" "cases" -}}
+{{- with $cases -}}
+<div class="tape" role="region" aria-label="{{ i18n "tape_title" }}">
+  <div class="wrap tape-inner">
+    <a class="tape-title" href="{{ "cases/" | relLangURL }}">{{ i18n "tape_title" }}</a>
+    <ul class="tape-list">
+    {{- range .ByDate.Reverse -}}
+      {{- $v := index hugo.Data.verdicts .Params.verdict -}}
+      <li><a class="tape-pill tape-{{ $v.class }}" href="{{ .RelPermalink }}" title="{{ .Title }}"{{ if eq .RelPermalink $page.RelPermalink }} aria-current="page"{{ end }}>
+        <span class="tape-name">{{ .Params.ticker }}</span>
+        <span class="tape-mark" aria-hidden="true"></span>
+        <span class="tape-value">{{ .Params.readout.value }}</span>
+        <span class="tape-verdict">{{ partial "verdict-text.html" (dict "key" .Params.verdict "field" "label") }}</span>
+      </a></li>
+    {{- end -}}
+    </ul>
+  </div>
+</div>
+{{- end -}}

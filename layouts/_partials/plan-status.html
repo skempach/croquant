@@ -1,0 +1,6 @@
+{{- $s := .Params.status | default "planned" -}}
+{{- if eq $s "done" -}}
+  {{ i18n "status_done" }}{{ with .Params.case }}: <a href="{{ (site.GetPage .).RelPermalink }}">{{ i18n "status_case_file" }}</a>{{ end }}
+{{- else if eq $s "running" -}}{{ i18n "status_running" }}
+{{- else -}}{{ i18n "status_planned" }}
+{{- end -}}

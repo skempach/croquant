@@ -1,0 +1,30 @@
+{{ define "main" }}
+<header class="steel band">
+  <div class="wrap head-grid">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.summary }}<p class="lede">{{ . }}</p>{{ end }}
+  </div>
+</header>
+<div class="wrap">
+  <article class="prose" style="margin-top:8px">
+    {{ .Content }}
+    <h2 id="plans">{{ i18n "plans_heading" }}</h2>
+    {{ with .Pages.ByDate.Reverse }}
+    <table>
+      <thead><tr><th>{{ i18n "plans_col_plan" }}</th><th>{{ i18n "plans_col_written" }}</th><th>{{ i18n "plans_col_status" }}</th></tr></thead>
+      <tbody>
+      {{ range . }}
+        <tr>
+          <td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td>
+          <td class="nowrap">{{ with .Params.written }}{{ partial "date.html" . }}{{ end }}</td>
+          <td>{{ partial "plan-status.html" . }}</td>
+        </tr>
+      {{ end }}
+      </tbody>
+    </table>
+    {{ else }}
+    <p>{{ i18n "plans_none" }}</p>
+    {{ end }}
+  </article>
+</div>
+{{ end }}

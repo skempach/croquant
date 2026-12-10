@@ -1,0 +1,8 @@
+{{- /* Usage: partial "verdict-badge.html" "REJECTED". A lamp plus the verdict word: never colour alone. */ -}}
+{{- $key := . -}}
+{{- $v := index hugo.Data.verdicts $key -}}
+{{- if $v -}}
+<span class="state state-{{ $v.class }}" title="{{ partial "verdict-text.html" (dict "key" $key "field" "short") }}"><span class="lamp" aria-hidden="true"></span>{{ partial "verdict-text.html" (dict "key" $key "field" "label") }}</span>
+{{- else -}}
+{{- errorf "Unknown verdict %q. Allowed: see data/verdicts.toml" $key -}}
+{{- end -}}

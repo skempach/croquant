@@ -1,0 +1,4 @@
+version,cell,trades a year,P&L p5,p25,median,p75,p95,chance of a losing year,source
+"Tradable rule, 2% stop",K200,188,"-$2,235","-$1,243",-$540,+$181,"+$1,177",69.6%,"monte_carlo.md: K200 on D, MC5"
+"Look-ahead target, 2% stop",LA-K200,190,"+$4,913","+$6,398","+$7,475","+$8,648","+$10,397",0.0%,"monte_carlo.md: LA-K200 on D, MC5"
+"Look-ahead target, 5% stop",LA-K500,190,"+$5,973","+$7,755","+$8,981","+$10,228","+$12,155",0.0%,"monte_carlo.md: LA-K500 on D, MC5"

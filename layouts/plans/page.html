@@ -1,0 +1,29 @@
+{{ define "main" }}
+{{- $file := printf "content/%s" (replace .File.Path "\\" "/") -}}
+<header class="steel band">
+  <div class="wrap">
+    <p class="crumb"><a href="{{ "plans/" | relLangURL }}">{{ i18n "plan_crumb" }}</a></p>
+    <div class="head-grid">
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.summary }}<p class="lede">{{ . }}</p>{{ end }}
+    </div>
+  </div>
+</header>
+<div class="wrap case-layout">
+  <article class="prose">
+    <aside class="disclaimer-box" data-disclaimer><strong>{{ i18n "plan_disclaimer_strong" }}</strong> {{ i18n "plan_disclaimer_text" }}</aside>
+    {{ .Content }}
+  </article>
+  <aside class="rail">
+    <dl class="facts">
+      <div><dt>{{ i18n "plan_status" }}</dt><dd>{{ partial "plan-status.html" . }}</dd></div>
+      <div><dt>{{ i18n "plan_written" }}</dt><dd>{{ with .Params.written }}{{ partial "date.html" . }}{{ end }}</dd></div>
+      <div><dt>{{ i18n "plan_record" }}</dt><dd>
+        {{- with site.Params.repo -}}<a href="{{ . }}/commits/main/{{ $file }}">{{ i18n "plan_every_change" }}</a>{{ i18n "plan_with_dates" }}{{- else -}}{{ i18n "plan_repo_later" }}{{- end -}}
+        {{- with .Params.archived }}. <a href="{{ . }}">{{ i18n "plan_archive" }}</a> {{ i18n "plan_archive_note" }}{{ end -}}
+      </dd></div>
+      {{ with .Params.market }}<div><dt>{{ i18n "plan_market" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+    </dl>
+  </aside>
+</div>
+{{ end }}

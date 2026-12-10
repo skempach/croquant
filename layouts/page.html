@@ -1,0 +1,8 @@
+{{ define "main" }}
+<header class="steel band">
+  <div class="wrap"><h1 style="margin:0">{{ .Title }}</h1>{{ with .Params.summary }}<p class="lede" style="margin-top:14px">{{ . }}</p>{{ end }}</div>
+</header>
+<div class="wrap">
+  <article class="prose" style="margin-top:8px">{{ .Content }}</article>
+</div>
+{{ end }}

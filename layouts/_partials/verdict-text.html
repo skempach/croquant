@@ -1,0 +1,6 @@
+{{- /* Usage: partial "verdict-text.html" (dict "key" "NO-EDGE" "field" "label")  - label or short, in the page language. */ -}}
+{{- $out := "" -}}
+{{- with index hugo.Data.verdicts .key -}}
+  {{- $out = or (index . (printf "%s_%s" $.field site.Language.Lang)) (index . $.field) (cond (eq $.field "label") .key "") -}}
+{{- end -}}
+{{- return $out -}}

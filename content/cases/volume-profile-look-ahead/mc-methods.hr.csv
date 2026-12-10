@@ -1,0 +1,5 @@
+metoda;konačni povrat p5;p25;medijan;p75;p95;vjerojatnost profita;izvor
+Miješanje tradeova (metoda iz rada);-65 %;-51 %;-39 %;-23 %;+7 %;7,9 %;monte_carlo.md: K200 on D, MC1 iid (paper method)
+Miješanje blokova od 20 tradeova;-65 %;-51 %;-38 %;-22 %;+7 %;7,1 %;monte_carlo.md: K200 on D, MC2 block 20
+Uz to i sreća u uzorku;-70 %;-54 %;-39 %;-17 %;+28 %;13,7 %;monte_carlo.md: K200 on D, MC3 edge uncertainty
+Bez edgea: bruto prosjek na 0;-63 %;-49 %;-36 %;-19 %;+12 %;9,2 %;monte_carlo.md: K200 on D, MC4 null (no gross edge)

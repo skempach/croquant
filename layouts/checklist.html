@@ -1,0 +1,28 @@
+{{ define "main" }}
+<header class="steel band">
+  <div class="wrap head-grid">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.summary }}<p class="lede">{{ . }}</p>{{ end }}
+  </div>
+</header>
+<div class="wrap checklist-wrap">
+  <div class="prose">{{ .Content }}</div>
+  {{- $hr := eq site.Language.Lang "hr" -}}
+  <p class="checklist-count" data-checklist-count hidden><b data-checked>0</b> {{ i18n "checklist_of_total" (len hugo.Data.checklist.q) }}</p>
+  <ol class="checklist">
+  {{ range $i, $q := hugo.Data.checklist.q }}
+    <li class="check-item" id="{{ $q.id }}">
+      <label class="check-q">
+        <input type="checkbox" name="{{ $q.id }}">
+        <span class="check-box" aria-hidden="true"></span>
+        <span class="check-num">{{ add $i 1 }}</span>
+        <span class="check-text">{{ if $hr }}{{ $q.question_hr }}{{ else }}{{ $q.question }}{{ end }}</span>
+      </label>
+      <p class="check-why">{{ if $hr }}{{ $q.why_hr }}{{ else }}{{ $q.why }}{{ end }}</p>
+      <p class="check-example"><span>{{ i18n "checklist_where" }}</span> {{ if $hr }}{{ $q.example_hr }}{{ else }}{{ $q.example }}{{ end }} <a href="{{ strings.TrimPrefix "/" $q.link | relLangURL }}">{{ if hasPrefix $q.link "/cases/" }}{{ i18n "checklist_read_case" }}{{ else }}{{ i18n "checklist_read_method" }}{{ end }}</a></p>
+    </li>
+  {{ end }}
+  </ol>
+  <p class="checklist-done" data-checklist-done hidden>{{ i18n "checklist_done" ("plans/" | relLangURL) | safeHTML }}</p>
+</div>
+{{ end }}

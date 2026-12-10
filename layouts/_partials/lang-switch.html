@@ -1,0 +1,14 @@
+{{- /* EN | HR switch: links to the same page in the other language, or to that language's home page. */ -}}
+{{- $page := . -}}
+<div class="lang-switch" role="group" aria-label="{{ i18n "lang_switch" }}">
+{{- range hugo.Sites -}}
+  {{- $l := .Language -}}
+  {{- if eq $l.Lang site.Language.Lang -}}
+    <span class="lang-on" aria-current="true" lang="{{ $l.Locale }}" title="{{ $l.Label }}">{{ upper $l.Lang }}</span>
+  {{- else -}}
+    {{- $href := .Home.RelPermalink -}}
+    {{- range $page.Translations -}}{{- if eq .Lang $l.Lang -}}{{- $href = .RelPermalink -}}{{- end -}}{{- end -}}
+    <a href="{{ $href }}" hreflang="{{ $l.Locale }}" lang="{{ $l.Locale }}" title="{{ $l.Label }}">{{ upper $l.Lang }}</a>
+  {{- end -}}
+{{- end -}}
+</div>

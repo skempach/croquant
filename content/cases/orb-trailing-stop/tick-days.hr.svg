@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="tick-days-t tick-days-d">
+<title id="tick-days-t">Kumulativni zbroj kroz 55 dana provjerenih stvarnim tickovima, trailing stop od 5 bodova</title><desc id="tick-days-d">Linijski graf. Kroz istih 55 tradeova model 1-minutnih barova zbraja +591,75 boda; stvarni redoslijed tickova zbraja +6,50 boda, prije troškova.</desc>
+<line class="s2" x1="20" y1="22" x2="42" y2="22" stroke-width="2.5"/>
+<text class="legend" x="50" y="27">Model 1-minutnih barova</text>
+<line class="s1" x1="230" y1="22" x2="252" y2="22" stroke-width="2.5"/>
+<text class="legend" x="260" y="27">Stvarni tickovi, isti dani, isto pravilo</text>
+<line class="grid" x1="76" x2="750" y1="344.0" y2="344.0"/>
+<text class="tick" x="68" y="349.0" text-anchor="end">-100</text>
+<line class="zero" x1="76" x2="750" y1="305.6" y2="305.6"/>
+<text class="tick" x="68" y="310.6" text-anchor="end">0</text>
+<line class="grid" x1="76" x2="750" y1="267.2" y2="267.2"/>
+<text class="tick" x="68" y="272.2" text-anchor="end">+100</text>
+<line class="grid" x1="76" x2="750" y1="228.8" y2="228.8"/>
+<text class="tick" x="68" y="233.8" text-anchor="end">+200</text>
+<line class="grid" x1="76" x2="750" y1="190.4" y2="190.4"/>
+<text class="tick" x="68" y="195.4" text-anchor="end">+300</text>
+<line class="grid" x1="76" x2="750" y1="152.0" y2="152.0"/>
+<text class="tick" x="68" y="157.0" text-anchor="end">+400</text>
+<line class="grid" x1="76" x2="750" y1="113.6" y2="113.6"/>
+<text class="tick" x="68" y="118.6" text-anchor="end">+500</text>
+<line class="grid" x1="76" x2="750" y1="75.2" y2="75.2"/>
+<text class="tick" x="68" y="80.2" text-anchor="end">+600</text>
+<text class="tick" x="88.3" y="364" text-anchor="middle">1</text>
+<text class="tick" x="198.5" y="364" text-anchor="middle">10</text>
+<text class="tick" x="321.1" y="364" text-anchor="middle">20</text>
+<text class="tick" x="443.6" y="364" text-anchor="middle">30</text>
+<text class="tick" x="566.2" y="364" text-anchor="middle">40</text>
+<text class="tick" x="688.7" y="364" text-anchor="middle">50</text>
+<text class="tick" x="750.0" y="364" text-anchor="middle">55</text>
+<text class="axis-title" x="413.0" y="390" text-anchor="middle">Redni broj tradea (2026-08-24 do 2026-12-02)</text>
+<text class="axis-title" transform="translate(18 200.0) rotate(-90)" text-anchor="middle">Bodovi, kumulativno, prije troškova</text>
+<path class="s2" d="M76.0,305.6 L88.3,298.9 L100.5,299.7 L112.8,300.0 L125.0,298.6 L137.3,299.6 L149.5,300.3 L161.8,299.7 L174.0,300.6 L186.3,299.5 L198.5,299.6 L210.8,297.2 L223.1,295.2 L235.3,295.8 L247.6,285.4 L259.8,280.3 L272.1,278.0 L284.3,275.6 L296.6,276.3 L308.8,276.4 L321.1,267.6 L333.3,264.0 L345.6,250.3 L357.9,251.6 L370.1,250.5 L382.4,249.6 L394.6,247.7 L406.9,236.7 L419.1,223.4 L431.4,219.9 L443.6,217.0 L455.9,217.4 L468.1,211.7 L480.4,211.4 L492.7,203.1 L504.9,196.2 L517.2,195.4 L529.4,192.9 L541.7,190.6 L553.9,190.6 L566.2,172.4 L578.4,162.9 L590.7,155.6 L602.9,148.6 L615.2,147.8 L627.5,147.9 L639.7,149.6 L652.0,150.1 L664.2,141.6 L676.5,141.8 L688.7,122.4 L701.0,102.9 L713.2,92.9 L725.5,91.7 L737.7,89.1 L750.0,78.4"/>
+<circle class="s2" cx="750.0" cy="78.4" r="5"><title>1-minutni barovi: +591,75 boda nakon 55 tradeova, +10,76 po tradeu</title></circle>
+<text class="label" x="762.0" y="83.4">+591,75 bod.</text>
+<path class="s1" d="M76.0,305.6 L88.3,304.8 L100.5,305.7 L112.8,306.0 L125.0,304.5 L137.3,305.5 L149.5,306.3 L161.8,305.7 L174.0,306.6 L186.3,305.4 L198.5,305.6 L210.8,303.3 L223.1,301.3 L235.3,301.9 L247.6,303.1 L259.8,302.4 L272.1,303.1 L284.3,302.6 L296.6,303.3 L308.8,303.4 L321.1,295.8 L333.3,295.5 L345.6,295.7 L357.9,297.0 L370.1,297.6 L382.4,296.9 L394.6,297.7 L406.9,294.3 L419.1,292.8 L431.4,291.0 L443.6,290.8 L455.9,291.2 L468.1,292.7 L480.4,292.4 L492.7,292.0 L504.9,293.4 L517.2,292.6 L529.4,294.2 L541.7,294.0 L553.9,294.9 L566.2,294.6 L578.4,295.3 L590.7,292.8 L602.9,294.6 L615.2,293.7 L627.5,295.4 L639.7,297.2 L652.0,297.6 L664.2,299.2 L676.5,299.4 L688.7,298.8 L701.0,300.6 L713.2,301.3 L725.5,300.1 L737.7,301.8 L750.0,303.1"/>
+<circle class="s1" cx="750.0" cy="303.1" r="5"><title>Stvarni tickovi: +6,50 boda nakon 55 tradeova, +0,12 po tradeu</title></circle>
+<text class="label" x="762.0" y="308.1">+6,50 bod.</text>
+</svg>

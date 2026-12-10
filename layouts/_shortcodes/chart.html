@@ -1,0 +1,33 @@
+{{- /*
+  Inline SVG chart from the page bundle, with a caption and the plotted numbers as a table.
+  Usage: {{< chart svg="stop-sweep.svg" data="stop-sweep.csv" caption="..." >}}
+  The CSV's first row is the header. Its last column should be the source of each number.
+  On a translated page, name.hr.svg / name.hr.csv replace name.svg / name.csv automatically;
+  Croatian CSVs use ";" between fields because their numbers carry decimal commas.
+*/ -}}
+{{- $svg := .Page.Resources.Get (.Get "svg") -}}
+{{- if not $svg -}}{{- errorf "chart: %q not found in %s" (.Get "svg") .Page.File.Path -}}{{- end -}}
+<figure class="chart">
+  <div class="chart-svg">{{ $svg.Content | safeHTML }}</div>
+  <figcaption>{{ .Get "caption" | markdownify }}</figcaption>
+  {{- with .Get "data" -}}
+  {{- with $.Page.Resources.Get . -}}
+  {{- $rows := "" -}}
+  {{- if strings.HasSuffix .Name ".hr.csv" }}{{ $rows = transform.Unmarshal (dict "delimiter" ";") . }}{{ else }}{{ $rows = transform.Unmarshal . }}{{ end -}}
+  <details class="chart-data">
+    <summary>{{ i18n "chart_show_numbers" }}</summary>
+    <div class="table-scroll">
+    <table>
+      <thead><tr>{{ range index $rows 0 }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
+      <tbody>
+      {{- range after 1 $rows -}}
+        <tr>{{ range . }}<td>{{ . }}</td>{{ end }}</tr>
+      {{- end -}}
+      </tbody>
+    </table>
+    </div>
+    <p class="muted"><a href="{{ .RelPermalink }}">{{ i18n "chart_download" }}</a></p>
+  </details>
+  {{- else -}}{{- errorf "chart: data %q not found" . -}}{{- end -}}
+  {{- end -}}
+</figure>

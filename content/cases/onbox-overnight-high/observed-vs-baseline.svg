@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="observed-vs-baseline-t observed-vs-baseline-d">
+<title id="observed-vs-baseline-t">Observed hit rates against a matched random level</title><desc id="observed-vs-baseline-d">Six pairs of dots. In every row the observed rate and the matched random-level rate sit within about 1.3 percentage points of each other, for example 79.4% observed against 79.0% for random levels.</desc>
+<circle class="s1" cx="26" cy="22" r="5"/>
+<text class="legend" x="38" y="27">Observed on MNQ</text>
+<circle class="s3" cx="196" cy="22" r="5"/>
+<text class="legend" x="208" y="27">Random level at the same distance (matched baseline)</text>
+<line class="grid" x1="320.0" x2="320.0" y1="48" y2="310"/>
+<text class="tick" x="320.0" y="330" text-anchor="middle">50%</text>
+<line class="grid" x1="455.0" x2="455.0" y1="48" y2="310"/>
+<text class="tick" x="455.0" y="330" text-anchor="middle">60%</text>
+<line class="grid" x1="590.0" x2="590.0" y1="48" y2="310"/>
+<text class="tick" x="590.0" y="330" text-anchor="middle">70%</text>
+<line class="grid" x1="725.0" x2="725.0" y1="48" y2="310"/>
+<text class="tick" x="725.0" y="330" text-anchor="middle">80%</text>
+<line class="grid" x1="860.0" x2="860.0" y1="48" y2="310"/>
+<text class="tick" x="860.0" y="330" text-anchor="middle">90%</text>
+<text class="row-label" x="20" y="82.2">Target touched by the close</text>
+<line class="axis" x1="711.5" x2="716.9" y1="77.2" y2="77.2" stroke-width="3"/>
+<circle class="s3" cx="711.5" cy="77.2" r="6"><title>Target touched by the close: random level 79.0% (n 1102)</title></circle>
+<circle class="s1" cx="716.9" cy="77.2" r="6"><title>Target touched by the close: observed 79.4%, difference +0.4 pp (n 1102)</title></circle>
+<text class="label" x="730.9" y="82.2">+0.4 pp</text>
+<text class="row-label" x="20" y="124.5">Target touched before the opposite level</text>
+<line class="axis" x1="627.8" x2="637.2" y1="119.5" y2="119.5" stroke-width="3"/>
+<circle class="s3" cx="627.8" cy="119.5" r="6"><title>Target touched before the opposite level: random level 72.8% (n 1102)</title></circle>
+<circle class="s1" cx="637.2" cy="119.5" r="6"><title>Target touched before the opposite level: observed 73.5%, difference +0.7 pp (n 1102)</title></circle>
+<text class="label" x="651.2" y="124.5">+0.7 pp</text>
+<text class="row-label" x="20" y="166.8">Upper half, overnight high touched</text>
+<line class="axis" x1="749.3" x2="766.8" y1="161.8" y2="161.8" stroke-width="3"/>
+<circle class="s3" cx="749.3" cy="161.8" r="6"><title>Upper half, overnight high touched: random level 81.8% (n 609)</title></circle>
+<circle class="s1" cx="766.8" cy="161.8" r="6"><title>Upper half, overnight high touched: observed 83.1%, difference +1.3 pp (n 609)</title></circle>
+<text class="label" x="780.8" y="166.8">+1.3 pp</text>
+<text class="row-label" x="20" y="209.2">Lower half, overnight low touched</text>
+<line class="axis" x1="654.8" x2="665.6" y1="204.2" y2="204.2" stroke-width="3"/>
+<circle class="s3" cx="665.6" cy="204.2" r="6"><title>Lower half, overnight low touched: random level 75.6% (n 493)</title></circle>
+<circle class="s1" cx="654.8" cy="204.2" r="6"><title>Lower half, overnight low touched: observed 74.8%, difference -0.8 pp (n 493)</title></circle>
+<text class="label" x="679.6" y="209.2">-0.8 pp</text>
+<text class="row-label" x="20" y="251.5">Touched by 10:00</text>
+<line class="axis" x1="433.4" x2="444.2" y1="246.5" y2="246.5" stroke-width="3"/>
+<circle class="s3" cx="444.2" cy="246.5" r="6"><title>Touched by 10:00: random level 59.2% (n 1102)</title></circle>
+<circle class="s1" cx="433.4" cy="246.5" r="6"><title>Touched by 10:00: observed 58.4%, difference -0.8 pp (n 1102)</title></circle>
+<text class="label" x="458.2" y="251.5">-0.8 pp</text>
+<text class="row-label" x="20" y="293.8">Touched by 11:00</text>
+<line class="axis" x1="584.6" x2="586.0" y1="288.8" y2="288.8" stroke-width="3"/>
+<circle class="s3" cx="584.6" cy="288.8" r="6"><title>Touched by 11:00: random level 69.6% (n 1102)</title></circle>
+<circle class="s1" cx="586.0" cy="288.8" r="6"><title>Touched by 11:00: observed 69.7%, difference +0.1 pp (n 1102)</title></circle>
+<text class="label" x="600.0" y="293.8">+0.1 pp</text>
+</svg>

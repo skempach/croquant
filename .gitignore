@@ -1,0 +1,19 @@
+# Hugo build output
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Private: never commit
+START_PROMPT.md
+tools/private_patterns.txt
+*.pkl
+*.parquet
+*.db
+*.sqlite
+raw_data/
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.vscode/
+__pycache__/

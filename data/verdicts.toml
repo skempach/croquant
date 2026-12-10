@@ -1,0 +1,43 @@
+# The only allowed verdicts. tools/check_site.py rejects anything else.
+# order = display order on the home scoreboard. label_hr / short_hr = Croatian text (English label defaults to the key).
+
+[REJECTED]
+key = "REJECTED"
+order = 1
+class = "rejected"
+short = "Failed its pre-registered gates, or the reported profit was shown to be an artifact."
+label_hr = "ODBAČENO"
+short_hr = "Nije prošlo unaprijed zadane provjere ili se pokazalo da je prijavljeni profit artefakt."
+
+[NO-EDGE]
+key = "NO-EDGE"
+order = 2
+label = "NO EDGE"
+class = "noedge"
+short = "Indistinguishable from a matched random baseline, with an interval tight enough to rule out a material effect."
+label_hr = "BEZ EDGEA"
+short_hr = "Ne razlikuje se od usporedivog random baselinea, a interval je dovoljno uzak da isključi značajan učinak."
+
+[INCONCLUSIVE]
+key = "INCONCLUSIVE"
+order = 3
+class = "inconclusive"
+short = "Cannot tell: too few trades, data problems, or the result depends on an unverifiable fill assumption."
+label_hr = "NEODLUČENO"
+short_hr = "Ne može se reći: premalo tradeova, problemi s podacima ili rezultat ovisi o pretpostavci o fillu koja se ne može provjeriti."
+
+[PASSED]
+key = "PASSED"
+order = 4
+class = "passed"
+short = "Survived these gates on this data. Not a recommendation to trade it."
+label_hr = "PROŠLO"
+short_hr = "Prošlo je ove provjere na ovim podacima. Nije preporuka za trgovanje."
+
+[DESCRIPTIVE]
+key = "DESCRIPTIVE"
+order = 5
+class = "descriptive"
+short = "Base rates only. No trading claim was tested."
+label_hr = "OPISNO"
+short_hr = "Samo base rateovi. Nijedna trading tvrdnja nije testirana."

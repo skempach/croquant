@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="worlds-t worlds-d">
+<title id="worlds-t">Isto pravilo, tri svijeta: bodova po tradeu uz stop od 2 % iz rada</title><desc id="worlds-d">Točkasti graf. Na stvarnom MNQ-u kauzalni target gubi 1,45 boda po tradeu, a look-ahead target zarađuje 19,83. Na dvije vrste random walka, gdje edge ne može postojati, look-ahead target i dalje zarađuje od +16,49 do +29,05 po tradeu.</desc>
+<line class="s1" x1="20" y1="20" x2="42" y2="20" stroke-width="2"/>
+<circle class="s1" cx="31" cy="20" r="4"/>
+<text class="legend" x="50" y="24">Kauzalni target (developing POC, za trgovanje)</text>
+<line class="s2" x1="365" y1="20" x2="387" y2="20" stroke-width="2"/>
+<circle class="s2" cx="376" cy="20" r="4"/>
+<text class="legend" x="395" y="24">Look-ahead target (konačni POC, kao u radu)</text>
+<line class="grid" x1="250.0" x2="250.0" y1="46" y2="250"/>
+<text class="tick" x="250.0" y="268" text-anchor="middle">-10</text>
+<line class="zero" x1="397.6" x2="397.6" y1="46" y2="250"/>
+<text class="tick" x="397.6" y="268" text-anchor="middle">0</text>
+<line class="grid" x1="545.2" x2="545.2" y1="46" y2="250"/>
+<text class="tick" x="545.2" y="268" text-anchor="middle">+10</text>
+<line class="grid" x1="692.9" x2="692.9" y1="46" y2="250"/>
+<text class="tick" x="692.9" y="268" text-anchor="middle">+20</text>
+<line class="grid" x1="840.5" x2="840.5" y1="46" y2="250"/>
+<text class="tick" x="840.5" y="268" text-anchor="middle">+30</text>
+<text class="axis-title" x="560.0" y="292" text-anchor="middle">Neto bodova po tradeu, nakon troškova (stop 2 %, K200)</text>
+<text class="row-label" x="20" y="89.0">Stvarni MNQ, 2019-09 do 2022-12</text>
+<circle class="s1" cx="376.2" cy="85.0" r="5"><title>Stvarni MNQ, 2019-09 do 2022-12: kauzalni target: -1,45 bod./trade</title></circle>
+<circle class="s2" cx="690.3" cy="85.0" r="5"><title>Stvarni MNQ, 2019-09 do 2022-12: look-ahead target: +19,83 bod./trade</title></circle>
+<text class="label" x="376.2" y="73.0" text-anchor="middle">-1,45</text>
+<text class="label" x="690.3" y="73.0" text-anchor="middle">+19,83</text>
+<line class="grid" x1="20" x2="870" y1="118.0" y2="118.0"/>
+<text class="row-label" x="20" y="155.0">Random walk A, 5 seedova</text>
+<circle class="s1" cx="387.9" cy="151.0" r="5"><title>Random walk A, 5 seedova: kauzalni target, seed 0: -0,66 bod./trade</title></circle>
+<circle class="s1" cx="351.9" cy="151.0" r="5"><title>Random walk A, 5 seedova: kauzalni target, seed 1: -3,10 bod./trade</title></circle>
+<circle class="s1" cx="364.4" cy="151.0" r="5"><title>Random walk A, 5 seedova: kauzalni target, seed 2: -2,25 bod./trade</title></circle>
+<circle class="s1" cx="361.2" cy="151.0" r="5"><title>Random walk A, 5 seedova: kauzalni target, seed 3: -2,47 bod./trade</title></circle>
+<circle class="s1" cx="317.9" cy="151.0" r="5"><title>Random walk A, 5 seedova: kauzalni target, seed 4: -5,40 bod./trade</title></circle>
+<circle class="s2" cx="726.2" cy="151.0" r="5"><title>Random walk A, 5 seedova: look-ahead target, seed 0: +22,26 bod./trade</title></circle>
+<circle class="s2" cx="647.8" cy="151.0" r="5"><title>Random walk A, 5 seedova: look-ahead target, seed 1: +16,95 bod./trade</title></circle>
+<circle class="s2" cx="641.0" cy="151.0" r="5"><title>Random walk A, 5 seedova: look-ahead target, seed 2: +16,49 bod./trade</title></circle>
+<circle class="s2" cx="711.9" cy="151.0" r="5"><title>Random walk A, 5 seedova: look-ahead target, seed 3: +21,29 bod./trade</title></circle>
+<circle class="s2" cx="670.6" cy="151.0" r="5"><title>Random walk A, 5 seedova: look-ahead target, seed 4: +18,49 bod./trade</title></circle>
+<line class="grid" x1="20" x2="870" y1="184.0" y2="184.0"/>
+<text class="row-label" x="20" y="221.0">Random walk B, 5 seedova</text>
+<circle class="s1" cx="270.4" cy="217.0" r="5"><title>Random walk B, 5 seedova: kauzalni target, seed 0: -8,62 bod./trade</title></circle>
+<circle class="s1" cx="329.6" cy="217.0" r="5"><title>Random walk B, 5 seedova: kauzalni target, seed 1: -4,61 bod./trade</title></circle>
+<circle class="s1" cx="304.6" cy="217.0" r="5"><title>Random walk B, 5 seedova: kauzalni target, seed 2: -6,30 bod./trade</title></circle>
+<circle class="s1" cx="311.9" cy="217.0" r="5"><title>Random walk B, 5 seedova: kauzalni target, seed 3: -5,81 bod./trade</title></circle>
+<circle class="s1" cx="334.9" cy="217.0" r="5"><title>Random walk B, 5 seedova: kauzalni target, seed 4: -4,25 bod./trade</title></circle>
+<circle class="s2" cx="671.6" cy="217.0" r="5"><title>Random walk B, 5 seedova: look-ahead target, seed 0: +18,56 bod./trade</title></circle>
+<circle class="s2" cx="725.0" cy="217.0" r="5"><title>Random walk B, 5 seedova: look-ahead target, seed 1: +22,18 bod./trade</title></circle>
+<circle class="s2" cx="796.9" cy="217.0" r="5"><title>Random walk B, 5 seedova: look-ahead target, seed 2: +27,05 bod./trade</title></circle>
+<circle class="s2" cx="719.4" cy="217.0" r="5"><title>Random walk B, 5 seedova: look-ahead target, seed 3: +21,80 bod./trade</title></circle>
+<circle class="s2" cx="826.5" cy="217.0" r="5"><title>Random walk B, 5 seedova: look-ahead target, seed 4: +29,05 bod./trade</title></circle>
+</svg>

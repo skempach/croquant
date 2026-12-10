@@ -1,0 +1,74 @@
+baseURL = "https://skempach.github.io/croquant/"   # GitHub Pages; change if a custom domain is added
+title = "CroQuant"
+enableRobotsTXT = true
+disableKinds = []
+
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false   # English at the root, Croatian under /hr/
+
+[params]
+  author = "skempach"              # pseudonym only, never a real name
+  repo = "https://github.com/skempach/croquant"
+
+[taxonomies]
+  failure_mode = "failure-modes"
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 2
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html", "rss"]
+
+# One block per language. A page is translated by a sibling file: index.md (English), index.hr.md (Croatian).
+[languages.en]
+  weight = 1
+  locale = "en"
+  label = "English"
+  [languages.en.params]
+    tagline = "Popular trading claims, tested with rules fixed before the test. Most of them fail."
+    description = "Pre-registered tests of popular trading strategies and claims, with the verdict published whether the idea passes or fails."
+  [[languages.en.menus.main]]
+    name = "Case files"
+    pageRef = "/cases"
+    weight = 10
+  [[languages.en.menus.main]]
+    name = "Methodology"
+    pageRef = "/methodology"
+    weight = 20
+  [[languages.en.menus.main]]
+    name = "Failure modes"
+    pageRef = "/failure-modes"
+    weight = 30
+  [[languages.en.menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 40
+
+[languages.hr]
+  weight = 2
+  locale = "hr"
+  label = "Hrvatski"
+  [languages.hr.params]
+    tagline = "Popularne tvrdnje o tradingu, testirane pravilima zadanima prije testa. Većina ih ne prođe."
+    description = "Unaprijed registrirani testovi popularnih trading strategija i tvrdnji, s presudom koja se objavljuje bez obzira na to prođe li ideja ili ne."
+  [[languages.hr.menus.main]]
+    name = "Slučajevi"
+    pageRef = "/cases"
+    weight = 10
+  [[languages.hr.menus.main]]
+    name = "Metodologija"
+    pageRef = "/methodology"
+    weight = 20
+  [[languages.hr.menus.main]]
+    name = "Zamke"
+    pageRef = "/failure-modes"
+    weight = 30
+  [[languages.hr.menus.main]]
+    name = "O meni"
+    pageRef = "/about"
+    weight = 40

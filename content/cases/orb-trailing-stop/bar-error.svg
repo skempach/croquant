@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="bar-error-t bar-error-d">
+<title id="bar-error-t">How many points per trade 1-minute bars add to each trailing stop</title><desc id="bar-error-d">Bar chart. On 55 days checked against real ticks, 1-minute bars overstate a 5-point trailing stop by 10.64 points per trade and a 10-point trail by 8.34. From 50 points up the error is 0.02 points.</desc>
+<rect class="s2" x="20" y="16" width="12" height="12" rx="2"/>
+<text class="legend" x="40" y="27">Under 50 pts: the tick check shows the bars are wrong</text>
+<rect class="s1" x="440" y="16" width="12" height="12" rx="2"/>
+<text class="legend" x="460" y="27">50 pts and over: bars match ticks</text>
+<line class="zero" x1="76" x2="876" y1="338.0" y2="338.0"/>
+<text class="tick" x="68" y="343.0" text-anchor="end">0</text>
+<line class="grid" x1="76" x2="876" y1="293.3" y2="293.3"/>
+<text class="tick" x="68" y="298.3" text-anchor="end">2</text>
+<line class="grid" x1="76" x2="876" y1="248.7" y2="248.7"/>
+<text class="tick" x="68" y="253.7" text-anchor="end">4</text>
+<line class="grid" x1="76" x2="876" y1="204.0" y2="204.0"/>
+<text class="tick" x="68" y="209.0" text-anchor="end">6</text>
+<line class="grid" x1="76" x2="876" y1="159.3" y2="159.3"/>
+<text class="tick" x="68" y="164.3" text-anchor="end">8</text>
+<line class="grid" x1="76" x2="876" y1="114.7" y2="114.7"/>
+<text class="tick" x="68" y="119.7" text-anchor="end">10</text>
+<line class="grid" x1="76" x2="876" y1="70.0" y2="70.0"/>
+<text class="tick" x="68" y="75.0" text-anchor="end">12</text>
+<path class="s2 bar" d="M89.5,338.0 L89.5,103.4 Q89.5,100.4 92.5,100.4 L121.0,100.4 Q124.0,100.4 124.0,103.4 L124.0,338.0 Z"><title>5 pt trail, 55 trades: bars +10.76, ticks +0.12, error +10.64 pts per trade</title></path>
+<text class="tick" x="106.8" y="358" text-anchor="middle">5</text>
+<text class="label" x="106.8" y="90.4" text-anchor="middle">+10.64</text>
+<path class="s2 bar" d="M151.1,338.0 L151.1,154.7 Q151.1,151.7 154.1,151.7 L182.5,151.7 Q185.5,151.7 185.5,154.7 L185.5,338.0 Z"><title>10 pt trail, 55 trades: bars +8.69, ticks +0.35, error +8.34 pts per trade</title></path>
+<text class="tick" x="168.3" y="358" text-anchor="middle">10</text>
+<text class="label" x="168.3" y="141.7" text-anchor="middle">+8.34</text>
+<path class="s2 bar" d="M212.6,338.0 L212.6,252.1 Q212.6,249.1 215.6,249.1 L244.1,249.1 Q247.1,249.1 247.1,252.1 L247.1,338.0 Z"><title>15 pt trail, 55 trades: bars +5.09, ticks +1.10, error +3.98 pts per trade</title></path>
+<text class="tick" x="229.8" y="358" text-anchor="middle">15</text>
+<path class="s2 bar" d="M274.2,338.0 L274.2,239.8 Q274.2,236.8 277.2,236.8 L305.6,236.8 Q308.6,236.8 308.6,239.8 L308.6,338.0 Z"><title>20 pt trail, 55 trades: bars +2.17, ticks -2.35, error +4.53 pts per trade</title></path>
+<text class="tick" x="291.4" y="358" text-anchor="middle">20</text>
+<path class="s2 bar" d="M335.7,338.0 L335.7,287.6 Q335.7,284.6 338.7,284.6 L367.2,284.6 Q370.2,284.6 370.2,287.6 L370.2,338.0 Z"><title>25 pt trail, 55 trades: bars +0.51, ticks -1.87, error +2.39 pts per trade</title></path>
+<text class="tick" x="352.9" y="358" text-anchor="middle">25</text>
+<path class="s2 bar" d="M397.2,338.0 L397.2,293.0 Q397.2,290.0 400.2,290.0 L428.7,290.0 Q431.7,290.0 431.7,293.0 L431.7,338.0 Z"><title>30 pt trail, 55 trades: bars -2.16, ticks -4.31, error +2.15 pts per trade</title></path>
+<text class="tick" x="414.5" y="358" text-anchor="middle">30</text>
+<path class="s2 bar" d="M458.8,338.0 L458.8,249.2 Q458.8,246.2 461.8,246.2 L490.2,246.2 Q493.2,246.2 493.2,249.2 L493.2,338.0 Z"><title>40 pt trail, 55 trades: bars -2.03, ticks -6.14, error +4.11 pts per trade</title></path>
+<text class="tick" x="476.0" y="358" text-anchor="middle">40</text>
+<path class="s1 bar" d="M520.3,338.0 L520.3,337.8 Q520.3,337.6 520.5,337.6 L554.5,337.6 Q554.8,337.6 554.8,337.8 L554.8,338.0 Z"><title>50 pt trail, 55 trades: bars -4.98, ticks -5.00, error +0.02 pts per trade</title></path>
+<text class="tick" x="537.5" y="358" text-anchor="middle">50</text>
+<text class="label" x="537.5" y="327.6" text-anchor="middle">+0.02</text>
+<path class="s1 bar" d="M581.8,338.0 L581.8,337.8 Q581.8,337.6 582.1,337.6 L616.1,337.6 Q616.3,337.6 616.3,337.8 L616.3,338.0 Z"><title>60 pt trail, 55 trades: bars -5.28, ticks -5.30, error +0.02 pts per trade</title></path>
+<text class="tick" x="599.1" y="358" text-anchor="middle">60</text>
+<path class="s1 bar" d="M643.4,338.0 L643.4,337.8 Q643.4,337.6 643.6,337.6 L677.6,337.6 Q677.8,337.6 677.8,337.8 L677.8,338.0 Z"><title>80 pt trail, 55 trades: bars -14.33, ticks -14.35, error +0.02 pts per trade</title></path>
+<text class="tick" x="660.6" y="358" text-anchor="middle">80</text>
+<path class="s1 bar" d="M704.9,338.0 L704.9,337.8 Q704.9,337.6 705.1,337.6 L739.2,337.6 Q739.4,337.6 739.4,337.8 L739.4,338.0 Z"><title>100 pt trail, 55 trades: bars -13.57, ticks -13.59, error +0.02 pts per trade</title></path>
+<text class="tick" x="722.2" y="358" text-anchor="middle">100</text>
+<path class="s1 bar" d="M766.5,338.0 L766.5,337.8 Q766.5,337.6 766.7,337.6 L800.7,337.6 Q800.9,337.6 800.9,337.8 L800.9,338.0 Z"><title>150 pt trail, 55 trades: bars -13.89, ticks -13.90, error +0.02 pts per trade</title></path>
+<text class="tick" x="783.7" y="358" text-anchor="middle">150</text>
+<path class="s1 bar" d="M828.0,338.0 L828.0,337.8 Q828.0,337.6 828.2,337.6 L862.2,337.6 Q862.5,337.6 862.5,337.8 L862.5,338.0 Z"><title>200 pt trail, 55 trades: bars -34.41, ticks -34.43, error +0.02 pts per trade</title></path>
+<text class="tick" x="845.2" y="358" text-anchor="middle">200</text>
+<text class="axis-title" x="476.0" y="388" text-anchor="middle">Trailing stop distance (points)</text>
+<text class="axis-title" transform="translate(18 204.0) rotate(-90)" text-anchor="middle">Points per trade added by the bars</text>
+</svg>

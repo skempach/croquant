@@ -1,0 +1,7 @@
+measure,observed %,matched random level %,difference pp,sessions,source
+Target touched by the close,79.4,79.0,+0.4,1102,"phase1.md 1-3 ATR null, POOLED, target touched"
+Target touched before the opposite level,73.5,72.8,+0.7,1102,"phase1.md 1-3 ATR null, POOLED, target before opposite"
+"Upper half, overnight high touched",83.1,81.8,+1.3,609,"phase1.md 1-3 ATR null, UPPER, target touched"
+"Lower half, overnight low touched",74.8,75.6,-0.8,493,"phase1.md 1-3 ATR null, LOWER, target touched"
+Touched by 10:00,58.4,59.2,-0.8,1102,"phase1.md 5, P(tap by 10:00)"
+Touched by 11:00,69.7,69.6,+0.1,1102,"phase1.md 5, P(tap by 11:00)"

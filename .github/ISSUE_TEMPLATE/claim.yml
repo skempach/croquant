@@ -1,0 +1,42 @@
+name: Suggest a claim to test
+description: A trading claim you have seen and want tested under fixed rules.
+title: "Claim: "
+labels: ["claim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks. Everything you write here is public. Please do not include personal details,
+        account numbers, or anyone's private or paid material (courses, paid groups, private
+        strategies). Not every claim gets tested; the ones that do are announced on the test plans page first.
+  - type: textarea
+    id: claim
+    attributes:
+      label: The claim
+      description: In one or two sentences, exactly as it is made. Include any numbers (win rate, Sharpe ratio, profit).
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where it is made
+      description: A public link (post, video with timestamp, paper, book and page). Public sources only.
+    validations:
+      required: true
+  - type: input
+    id: market
+    attributes:
+      label: Market and timeframe
+      description: For example "NQ futures, 5-minute bars, regular session".
+  - type: textarea
+    id: rules
+    attributes:
+      label: The rules, if they are stated
+      description: Entry, exit, stop, target, filters. Leave empty if the source is vague; that is useful to know too.
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Confirm
+      options:
+        - label: The source is public and I am not sharing anyone's private or paid material.
+          required: true

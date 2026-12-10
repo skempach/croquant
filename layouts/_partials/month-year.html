@@ -1,0 +1,3 @@
+{{- /* Usage: partial "month-year.html" .Params.tested  -> "Sep 2026" / "rujan 2026." */ -}}
+{{- $d := time.AsTime . -}}
+{{- return i18n "month_year" (dict "Month" (i18n (printf "month_%d" (int $d.Month))) "Year" $d.Year) -}}

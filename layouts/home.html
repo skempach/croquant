@@ -1,0 +1,57 @@
+{{ define "main" }}
+{{ $cases := where site.RegularPages "Section" "cases" }}
+{{ $passed := len (where $cases "Params.verdict" "PASSED") }}
+<section class="steel band home-top">
+  <div class="wrap">
+    <div class="head-grid">
+      <h1>{{ site.Params.tagline }}</h1>
+      <div class="home-intro">{{ .Content }}</div>
+    </div>
+
+    <div class="console">
+      <div class="readout">
+        <span class="state"><span class="lamp" aria-hidden="true"></span>{{ i18n "home_running_total" }}</span>
+        <div>
+          <div class="readout-value">{{ $passed }} / {{ len $cases }}</div>
+          <div class="readout-label">{{ i18n "home_passed_label" }}</div>
+        </div>
+        <ul class="tally" aria-label="{{ i18n "home_verdicts_so_far" }}">
+          {{ range $v := sort hugo.Data.verdicts "order" }}
+            {{ $n := len (where $cases "Params.verdict" $v.key) }}
+            {{ if $n }}<li><span class="n">{{ $n }}</span> {{ partial "verdict-text.html" (dict "key" $v.key "field" "label") | lower }}</li>{{ end }}
+          {{ end }}
+        </ul>
+      </div>
+      <div class="strips case-list">
+        {{ partial "case-table.html" (first 6 $cases.ByDate.Reverse) }}
+        <a class="strips-foot" href="{{ "cases/" | relLangURL }}">{{ i18n "home_all_cases" }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>{{ i18n "home_gates_title" }}</h2>
+      <a href="{{ "methodology/" | relLangURL }}">{{ i18n "home_read_methodology" }}</a>
+    </div>
+    <div class="gates">
+      {{ range seq 5 }}<div class="gate"><h3>{{ i18n (printf "gate%d_title" .) }}</h3><p>{{ i18n (printf "gate%d_text" .) }}</p></div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="band steel ways">
+  <div class="wrap ways-grid">
+    {{ range $i, $href := slice "checklist/" "plans/" "suggest/" }}{{ $n := add $i 1 }}
+    <a class="way" href="{{ $href | relLangURL }}">
+      <span class="way-kicker">{{ i18n (printf "way%d_kicker" $n) }}</span>
+      <span class="way-title">{{ i18n (printf "way%d_title" $n) }}</span>
+      <span class="way-text">{{ i18n (printf "way%d_text" $n) }}</span>
+    </a>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

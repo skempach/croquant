@@ -1,0 +1,6 @@
+{{- /* Site-root links ("/methodology/") get the baseURL path and the page language (/hr/), so they work under a GitHub Pages subpath too. */ -}}
+{{- $u := .Destination -}}
+{{- $external := or (strings.HasPrefix $u "http://") (strings.HasPrefix $u "https://") -}}
+{{- if strings.HasPrefix $u "/" -}}{{- $u = relLangURL (strings.TrimPrefix "/" $u) -}}{{- end -}}
+<a href="{{ $u | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $external }} rel="noopener"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- /* */ -}}

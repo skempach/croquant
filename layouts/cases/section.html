@@ -1,0 +1,21 @@
+{{ define "main" }}
+<section class="steel band">
+  <div class="wrap">
+    <h1>{{ .Title }}</h1>
+    <div class="home-intro">{{ .Content }}</div>
+    <div class="strips case-list" style="margin-top:28px">
+      {{ partial "case-table.html" .Pages.ByDate.Reverse }}
+    </div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2 style="margin-top:0">{{ i18n "verdicts_meaning" }}</h2>
+    <div class="legend-grid">
+      {{ range $v := sort hugo.Data.verdicts "order" }}
+        <div>{{ partial "verdict-badge.html" $v.key }}<p>{{ partial "verdict-text.html" (dict "key" $v.key "field" "short") }}</p></div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,17 @@
+{{ define "main" }}
+<header class="steel band">
+  <div class="wrap head-grid">
+    <h1>{{ i18n "notfound_title" }}</h1>
+    <p class="lede">{{ i18n "notfound_lede" ("corrections/" | relLangURL) | safeHTML }}</p>
+  </div>
+</header>
+<section class="band">
+  <div class="wrap">
+    <div class="section-head"><h2>{{ i18n "notfound_start" }}</h2></div>
+    <div class="strips case-list">
+      {{ partial "case-table.html" (first 6 (where site.RegularPages "Section" "cases").ByDate.Reverse) }}
+      <a class="strips-foot" href="{{ "checklist/" | relLangURL }}">{{ i18n "notfound_check" }}</a>
+    </div>
+  </div>
+</section>
+{{ end }}
