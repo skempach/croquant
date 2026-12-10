@@ -1,0 +1,9 @@
+year,pts/day after costs,period,source
+2019,+3.6,in-sample,"portfolio_V.md, D table"
+2020,-0.7,in-sample,"portfolio_V.md, D table"
+2021,+3.2,in-sample,"portfolio_V.md, D table"
+2022,+15.6,in-sample,"portfolio_V.md, D table"
+2023,+0.5,sealed test,"portfolio_V.md, V table"
+2024,+0.5,sealed test,"portfolio_V.md, V table"
+2025,-1.4,sealed test,"portfolio_V.md, V table"
+2026,-14.8,sealed test,"portfolio_V.md, V table"

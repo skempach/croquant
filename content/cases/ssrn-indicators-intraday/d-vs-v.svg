@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 554" role="img" aria-labelledby="d-vs-v-t d-vs-v-d">
+<title id="d-vs-v-t">The 12 trend systems on 30-minute bars: chosen on 2019-2022, judged on 2023-2026</title><desc id="d-vs-v-d">Dot plot. Each system's average points per day after costs on 2019-2022 (hollow) and on the sealed years 2023-2026 (filled). The six chosen for their 2019-2022 results earned +3.91 to +7.79; on 2023-2026 five of the six lost money.</desc>
+<circle class="s3" cx="26" cy="22" r="5"/>
+<text class="legend" x="38" y="27">2019-2022 (where they were chosen)</text>
+<circle class="s1" cx="386" cy="22" r="5"/>
+<text class="legend" x="398" y="27">2023-2026 (sealed, opened once)</text>
+<line class="grid" x1="230.0" x2="230.0" y1="62" y2="498"/>
+<text class="tick" x="230.0" y="518" text-anchor="middle">-8</text>
+<line class="grid" x1="296.7" x2="296.7" y1="62" y2="498"/>
+<text class="tick" x="296.7" y="518" text-anchor="middle">-6</text>
+<line class="grid" x1="363.3" x2="363.3" y1="62" y2="498"/>
+<text class="tick" x="363.3" y="518" text-anchor="middle">-4</text>
+<line class="grid" x1="430.0" x2="430.0" y1="62" y2="498"/>
+<text class="tick" x="430.0" y="518" text-anchor="middle">-2</text>
+<line class="zero" x1="496.7" x2="496.7" y1="62" y2="498"/>
+<text class="tick" x="496.7" y="518" text-anchor="middle">0</text>
+<line class="grid" x1="563.3" x2="563.3" y1="62" y2="498"/>
+<text class="tick" x="563.3" y="518" text-anchor="middle">+2</text>
+<line class="grid" x1="630.0" x2="630.0" y1="62" y2="498"/>
+<text class="tick" x="630.0" y="518" text-anchor="middle">+4</text>
+<line class="grid" x1="696.7" x2="696.7" y1="62" y2="498"/>
+<text class="tick" x="696.7" y="518" text-anchor="middle">+6</text>
+<line class="grid" x1="763.3" x2="763.3" y1="62" y2="498"/>
+<text class="tick" x="763.3" y="518" text-anchor="middle">+8</text>
+<line class="grid" x1="830.0" x2="830.0" y1="62" y2="498"/>
+<text class="tick" x="830.0" y="518" text-anchor="middle">+10</text>
+<text class="row-label" x="20" y="92" font-weight="600">Chosen for the portfolio (P6)</text>
+<text class="row-label" x="36" y="124.0">PI-DMC</text>
+<line class="axis" x1="376.0" x2="756.3" y1="119.0" y2="119.0" stroke-width="2"/>
+<circle class="s3" cx="756.3" cy="119.0" r="6"><title>PI-DMC, 30 min: +7.79 pts/day on 2019-2022, -3.62 on 2023-2026</title></circle>
+<circle class="s1" cx="376.0" cy="119.0" r="6"><title>PI-DMC, 30 min: +7.79 pts/day on 2019-2022, -3.62 on 2023-2026</title></circle>
+<text class="label" x="890" y="124.0" text-anchor="end">-3.62</text>
+<text class="row-label" x="36" y="154.0">PI-RNQ</text>
+<line class="axis" x1="329.7" x2="731.0" y1="149.0" y2="149.0" stroke-width="2"/>
+<circle class="s3" cx="731.0" cy="149.0" r="6"><title>PI-RNQ, 30 min: +7.03 pts/day on 2019-2022, -5.01 on 2023-2026</title></circle>
+<circle class="s1" cx="329.7" cy="149.0" r="6"><title>PI-RNQ, 30 min: +7.03 pts/day on 2019-2022, -5.01 on 2023-2026</title></circle>
+<text class="label" x="890" y="154.0" text-anchor="end">-5.01</text>
+<text class="row-label" x="36" y="184.0">PI-MII</text>
+<line class="axis" x1="361.3" x2="709.3" y1="179.0" y2="179.0" stroke-width="2"/>
+<circle class="s3" cx="709.3" cy="179.0" r="6"><title>PI-MII, 30 min: +6.38 pts/day on 2019-2022, -4.06 on 2023-2026</title></circle>
+<circle class="s1" cx="361.3" cy="179.0" r="6"><title>PI-MII, 30 min: +6.38 pts/day on 2019-2022, -4.06 on 2023-2026</title></circle>
+<text class="label" x="890" y="184.0" text-anchor="end">-4.06</text>
+<text class="row-label" x="36" y="214.0">PI-REF</text>
+<line class="axis" x1="377.3" x2="689.7" y1="209.0" y2="209.0" stroke-width="2"/>
+<circle class="s3" cx="689.7" cy="209.0" r="6"><title>PI-REF, 30 min: +5.79 pts/day on 2019-2022, -3.58 on 2023-2026</title></circle>
+<circle class="s1" cx="377.3" cy="209.0" r="6"><title>PI-REF, 30 min: +5.79 pts/day on 2019-2022, -3.58 on 2023-2026</title></circle>
+<text class="label" x="890" y="214.0" text-anchor="end">-3.58</text>
+<text class="row-label" x="36" y="244.0">PI-LSO</text>
+<line class="axis" x1="500.7" x2="629.7" y1="239.0" y2="239.0" stroke-width="2"/>
+<circle class="s3" cx="629.7" cy="239.0" r="6"><title>PI-LSO, 30 min: +3.99 pts/day on 2019-2022, +0.12 on 2023-2026</title></circle>
+<circle class="s1" cx="500.7" cy="239.0" r="6"><title>PI-LSO, 30 min: +3.99 pts/day on 2019-2022, +0.12 on 2023-2026</title></circle>
+<text class="label" x="890" y="244.0" text-anchor="end">+0.12</text>
+<text class="row-label" x="36" y="274.0">PI-DRI</text>
+<line class="axis" x1="440.3" x2="627.0" y1="269.0" y2="269.0" stroke-width="2"/>
+<circle class="s3" cx="627.0" cy="269.0" r="6"><title>PI-DRI, 30 min: +3.91 pts/day on 2019-2022, -1.69 on 2023-2026</title></circle>
+<circle class="s1" cx="440.3" cy="269.0" r="6"><title>PI-DRI, 30 min: +3.91 pts/day on 2019-2022, -1.69 on 2023-2026</title></circle>
+<text class="label" x="890" y="274.0" text-anchor="end">-1.69</text>
+<text class="row-label" x="20" y="306" font-weight="600">Not chosen</text>
+<text class="row-label" x="36" y="338.0">PI-PAR</text>
+<line class="axis" x1="277.7" x2="562.3" y1="333.0" y2="333.0" stroke-width="2"/>
+<circle class="s3" cx="562.3" cy="333.0" r="6"><title>PI-PAR, 30 min: +1.97 pts/day on 2019-2022, -6.57 on 2023-2026</title></circle>
+<circle class="s1" cx="277.7" cy="333.0" r="6"><title>PI-PAR, 30 min: +1.97 pts/day on 2019-2022, -6.57 on 2023-2026</title></circle>
+<text class="label" x="890" y="338.0" text-anchor="end">-6.57</text>
+<text class="row-label" x="36" y="368.0">PI-MAB</text>
+<line class="axis" x1="521.3" x2="556.0" y1="363.0" y2="363.0" stroke-width="2"/>
+<circle class="s3" cx="521.3" cy="363.0" r="6"><title>PI-MAB, 30 min: +0.74 pts/day on 2019-2022, +1.78 on 2023-2026</title></circle>
+<circle class="s1" cx="556.0" cy="363.0" r="6"><title>PI-MAB, 30 min: +0.74 pts/day on 2019-2022, +1.78 on 2023-2026</title></circle>
+<text class="label" x="890" y="368.0" text-anchor="end">+1.78</text>
+<text class="row-label" x="36" y="398.0">PI-DRP</text>
+<line class="axis" x1="278.7" x2="512.3" y1="393.0" y2="393.0" stroke-width="2"/>
+<circle class="s3" cx="512.3" cy="393.0" r="6"><title>PI-DRP, 30 min: +0.47 pts/day on 2019-2022, -6.54 on 2023-2026</title></circle>
+<circle class="s1" cx="278.7" cy="393.0" r="6"><title>PI-DRP, 30 min: +0.47 pts/day on 2019-2022, -6.54 on 2023-2026</title></circle>
+<text class="label" x="890" y="398.0" text-anchor="end">-6.54</text>
+<text class="row-label" x="36" y="428.0">PI-ALX</text>
+<line class="axis" x1="510.7" x2="640.3" y1="423.0" y2="423.0" stroke-width="2"/>
+<circle class="s3" cx="510.7" cy="423.0" r="6"><title>PI-ALX, 30 min: +0.42 pts/day on 2019-2022, +4.31 on 2023-2026</title></circle>
+<circle class="s1" cx="640.3" cy="423.0" r="6"><title>PI-ALX, 30 min: +0.42 pts/day on 2019-2022, +4.31 on 2023-2026</title></circle>
+<text class="label" x="890" y="428.0" text-anchor="end">+4.31</text>
+<text class="row-label" x="36" y="458.0">PI-CHL</text>
+<line class="axis" x1="470.3" x2="506.7" y1="453.0" y2="453.0" stroke-width="2"/>
+<circle class="s3" cx="506.7" cy="453.0" r="6"><title>PI-CHL, 30 min: +0.30 pts/day on 2019-2022, -0.79 on 2023-2026</title></circle>
+<circle class="s1" cx="470.3" cy="453.0" r="6"><title>PI-CHL, 30 min: +0.30 pts/day on 2019-2022, -0.79 on 2023-2026</title></circle>
+<text class="label" x="890" y="458.0" text-anchor="end">-0.79</text>
+<text class="row-label" x="36" y="488.0">PI-DRM</text>
+<line class="axis" x1="278.3" x2="379.0" y1="483.0" y2="483.0" stroke-width="2"/>
+<circle class="s3" cx="278.3" cy="483.0" r="6"><title>PI-DRM, 30 min: -6.55 pts/day on 2019-2022, -3.53 on 2023-2026</title></circle>
+<circle class="s1" cx="379.0" cy="483.0" r="6"><title>PI-DRM, 30 min: -6.55 pts/day on 2019-2022, -3.53 on 2023-2026</title></circle>
+<text class="label" x="890" y="488.0" text-anchor="end">-3.53</text>
+<text class="axis-title" x="530.0" y="540" text-anchor="middle">Points per day after costs, 1 MNQ</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="p6-years-t p6-years-d">
+<title id="p6-years-t">Izabrani portfelj (P6), godinu po godinu</title><desc id="p6-years-d">Stupčasti graf. Na godinama iz kojih je izabran P6 je 2022. imao prosjek od +15,6 bodova dnevno, a drugdje malo. Na zapečaćenim godinama dao je +0,5, +0,5 i -1,4, a zatim -14,8 2026.</desc>
+<rect class="s2" x="20" y="16" width="12" height="12" rx="2"/>
+<text class="legend" x="40" y="27">2019.-2022.: in-sample, godine na kojima je izabrano šest sustava</text>
+<rect class="s1" x="20" y="40" width="12" height="12" rx="2"/>
+<text class="legend" x="40" y="51">2023.-2026.: zapečaćeno, pokrenuto jednom</text>
+<line class="grid" x1="70" x2="876" y1="330.0" y2="330.0"/>
+<text class="tick" x="62" y="335.0" text-anchor="end">-20</text>
+<line class="grid" x1="70" x2="876" y1="304.6" y2="304.6"/>
+<text class="tick" x="62" y="309.6" text-anchor="end">-16</text>
+<line class="grid" x1="70" x2="876" y1="279.2" y2="279.2"/>
+<text class="tick" x="62" y="284.2" text-anchor="end">-12</text>
+<line class="grid" x1="70" x2="876" y1="253.8" y2="253.8"/>
+<text class="tick" x="62" y="258.8" text-anchor="end">-8</text>
+<line class="grid" x1="70" x2="876" y1="228.4" y2="228.4"/>
+<text class="tick" x="62" y="233.4" text-anchor="end">-4</text>
+<line class="zero" x1="70" x2="876" y1="203.0" y2="203.0"/>
+<text class="tick" x="62" y="208.0" text-anchor="end">0</text>
+<line class="grid" x1="70" x2="876" y1="177.6" y2="177.6"/>
+<text class="tick" x="62" y="182.6" text-anchor="end">+4</text>
+<line class="grid" x1="70" x2="876" y1="152.2" y2="152.2"/>
+<text class="tick" x="62" y="157.2" text-anchor="end">+8</text>
+<line class="grid" x1="70" x2="876" y1="126.8" y2="126.8"/>
+<text class="tick" x="62" y="131.8" text-anchor="end">+12</text>
+<line class="grid" x1="70" x2="876" y1="101.4" y2="101.4"/>
+<text class="tick" x="62" y="106.4" text-anchor="end">+16</text>
+<line class="grid" x1="70" x2="876" y1="76.0" y2="76.0"/>
+<text class="tick" x="62" y="81.0" text-anchor="end">+20</text>
+<path class="s2 bar" d="M92.2,203.0 L92.2,183.1 Q92.2,180.1 95.2,180.1 L145.6,180.1 Q148.6,180.1 148.6,183.1 L148.6,203.0 Z"><title>2019.: +3,6 bod./dan (in-sample)</title></path>
+<text class="label" x="120.4" y="172.1" text-anchor="middle">+3,6</text>
+<text class="tick" x="120.4" y="352" text-anchor="middle">2019.</text>
+<path class="s2 bar neg" d="M192.9,203.0 L192.9,205.2 Q192.9,207.4 195.1,207.4 L247.1,207.4 Q249.3,207.4 249.3,205.2 L249.3,203.0 Z"><title>2020.: -0,7 bod./dan (in-sample)</title></path>
+<text class="label" x="221.1" y="227.4" text-anchor="middle">-0,7</text>
+<text class="tick" x="221.1" y="352" text-anchor="middle">2020.</text>
+<path class="s2 bar" d="M293.7,203.0 L293.7,185.7 Q293.7,182.7 296.7,182.7 L347.1,182.7 Q350.1,182.7 350.1,185.7 L350.1,203.0 Z"><title>2021.: +3,2 bod./dan (in-sample)</title></path>
+<text class="label" x="321.9" y="174.7" text-anchor="middle">+3,2</text>
+<text class="tick" x="321.9" y="352" text-anchor="middle">2021.</text>
+<path class="s2 bar" d="M394.4,203.0 L394.4,106.9 Q394.4,103.9 397.4,103.9 L447.8,103.9 Q450.8,103.9 450.8,106.9 L450.8,203.0 Z"><title>2022.: +15,6 bod./dan (in-sample)</title></path>
+<text class="label" x="422.6" y="95.9" text-anchor="middle">+15,6</text>
+<text class="tick" x="422.6" y="352" text-anchor="middle">2022.</text>
+<path class="s1 bar" d="M495.2,203.0 L495.2,201.4 Q495.2,199.8 496.8,199.8 L550.0,199.8 Q551.6,199.8 551.6,201.4 L551.6,203.0 Z"><title>2023.: +0,5 bod./dan (zapečaćeni test)</title></path>
+<text class="label" x="523.4" y="191.8" text-anchor="middle">+0,5</text>
+<text class="tick" x="523.4" y="352" text-anchor="middle">2023.</text>
+<path class="s1 bar" d="M595.9,203.0 L595.9,201.4 Q595.9,199.8 597.5,199.8 L650.7,199.8 Q652.3,199.8 652.3,201.4 L652.3,203.0 Z"><title>2024.: +0,5 bod./dan (zapečaćeni test)</title></path>
+<text class="label" x="624.1" y="191.8" text-anchor="middle">+0,5</text>
+<text class="tick" x="624.1" y="352" text-anchor="middle">2024.</text>
+<path class="s1 bar neg" d="M696.7,203.0 L696.7,208.9 Q696.7,211.9 699.7,211.9 L750.1,211.9 Q753.1,211.9 753.1,208.9 L753.1,203.0 Z"><title>2025.: -1,4 bod./dan (zapečaćeni test)</title></path>
+<text class="label" x="724.9" y="231.9" text-anchor="middle">-1,4</text>
+<text class="tick" x="724.9" y="352" text-anchor="middle">2025.</text>
+<path class="s1 bar neg" d="M797.4,203.0 L797.4,294.0 Q797.4,297.0 800.4,297.0 L850.8,297.0 Q853.8,297.0 853.8,294.0 L853.8,203.0 Z"><title>2026.: -14,8 bod./dan (zapečaćeni test)</title></path>
+<text class="label" x="825.6" y="317.0" text-anchor="middle">-14,8</text>
+<text class="tick" x="825.6" y="352" text-anchor="middle">2026.</text>
+<text class="axis-title" transform="translate(18 203.0) rotate(-90)" text-anchor="middle">Bodova po danu nakon troškova</text>
+</svg>

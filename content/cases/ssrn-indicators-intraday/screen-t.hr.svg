@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="screen-t-t screen-t-d">
+<title id="screen-t-t">Svih 60 pravila na razdoblju 2019.-2022., poredano po t-statistici</title><desc id="screen-t-d">Stupčasti graf 60 t-statistika, poredanih od +1,67 do -2,55. Nijedna ne doseže Holmov prag od oko 2,94 potreban za prolaz, a najbolja je ispod 2,3 koliko bi sama sreća očekivano dala iz 60 pokušaja.</desc>
+<line class="grid" x1="70" x2="876" y1="364.0" y2="364.0"/>
+<text class="tick" x="62" y="369.0" text-anchor="end">-3</text>
+<line class="grid" x1="70" x2="876" y1="314.2" y2="314.2"/>
+<text class="tick" x="62" y="319.2" text-anchor="end">-2</text>
+<line class="grid" x1="70" x2="876" y1="264.3" y2="264.3"/>
+<text class="tick" x="62" y="269.3" text-anchor="end">-1</text>
+<line class="zero" x1="70" x2="876" y1="214.5" y2="214.5"/>
+<text class="tick" x="62" y="219.5" text-anchor="end">0</text>
+<line class="grid" x1="70" x2="876" y1="164.6" y2="164.6"/>
+<text class="tick" x="62" y="169.6" text-anchor="end">+1</text>
+<line class="grid" x1="70" x2="876" y1="114.8" y2="114.8"/>
+<text class="tick" x="62" y="119.8" text-anchor="end">+2</text>
+<line class="grid" x1="70" x2="876" y1="64.9" y2="64.9"/>
+<text class="tick" x="62" y="69.9" text-anchor="end">+3</text>
+<line class="zero" x1="70" x2="876" y1="67.9" y2="67.9" stroke-dasharray="6 4" stroke-width="1.5"/>
+<text class="tick" x="872" y="60.9" text-anchor="end">Potrebno za prolaz: t ≈ 2,94 (Holm, 60 testova)</text>
+<line class="zero" x1="70" x2="876" y1="99.8" y2="99.8" stroke-dasharray="6 4" stroke-width="1.5"/>
+<text class="tick" x="872" y="92.8" text-anchor="end">Najbolji t koji daje sama sreća iz 60 pokušaja: oko 2,3</text>
+<path class="s1 bar" d="M72.6,214.5 L72.6,134.2 Q72.6,131.2 75.6,131.2 L77.9,131.2 Q80.9,131.2 80.9,134.2 L80.9,214.5 Z"><title>PI-DMC, 30 min: +7,79 bod./dan nakon troškova, t +1,67</title></path>
+<path class="s1 bar" d="M86.0,214.5 L86.0,143.7 Q86.0,140.7 89.0,140.7 L91.3,140.7 Q94.3,140.7 94.3,143.7 L94.3,214.5 Z"><title>PI-RNQ, 30 min: +7,03 bod./dan nakon troškova, t +1,48</title></path>
+<path class="s1 bar" d="M99.4,214.5 L99.4,151.7 Q99.4,148.7 102.4,148.7 L104.7,148.7 Q107.7,148.7 107.7,151.7 L107.7,214.5 Z"><title>PI-MII, 30 min: +6,38 bod./dan nakon troškova, t +1,32</title></path>
+<path class="s1 bar" d="M112.9,214.5 L112.9,157.6 Q112.9,154.6 115.9,154.6 L118.2,154.6 Q121.2,154.6 121.2,157.6 L121.2,214.5 Z"><title>PI-REF, 30 min: +5,79 bod./dan nakon troškova, t +1,20</title></path>
+<path class="s1 bar" d="M126.3,214.5 L126.3,166.6 Q126.3,163.6 129.3,163.6 L131.6,163.6 Q134.6,163.6 134.6,166.6 L134.6,214.5 Z"><title>PI-DRI, 30 min: +3,91 bod./dan nakon troškova, t +1,02</title></path>
+<path class="s1 bar" d="M139.7,214.5 L139.7,172.1 Q139.7,169.1 142.7,169.1 L145.0,169.1 Q148.0,169.1 148.0,172.1 L148.0,214.5 Z"><title>PI-CHL, 15 min: +4,72 bod./dan nakon troškova, t +0,91</title></path>
+<path class="s1 bar" d="M153.2,214.5 L153.2,173.6 Q153.2,170.6 156.2,170.6 L158.5,170.6 Q161.5,170.6 161.5,173.6 L161.5,214.5 Z"><title>PI-LSO, 30 min: +3,99 bod./dan nakon troškova, t +0,88</title></path>
+<path class="s1 bar" d="M166.6,214.5 L166.6,176.1 Q166.6,173.1 169.6,173.1 L171.9,173.1 Q174.9,173.1 174.9,176.1 L174.9,214.5 Z"><title>PI-RNQ, 15 min: +3,93 bod./dan nakon troškova, t +0,83</title></path>
+<path class="s1 bar" d="M180.0,214.5 L180.0,179.1 Q180.0,176.1 183.0,176.1 L185.3,176.1 Q188.3,176.1 188.3,179.1 L188.3,214.5 Z"><title>NRTZ MOM, 30 min: +2,54 bod./dan nakon troškova, t +0,77</title></path>
+<path class="s1 bar" d="M193.5,214.5 L193.5,183.6 Q193.5,180.6 196.5,180.6 L198.8,180.6 Q201.8,180.6 201.8,183.6 L201.8,214.5 Z"><title>PI-LSO, 15 min: +2,93 bod./dan nakon troškova, t +0,68</title></path>
+<path class="s1 bar" d="M206.9,214.5 L206.9,184.6 Q206.9,181.6 209.9,181.6 L212.2,181.6 Q215.2,181.6 215.2,184.6 L215.2,214.5 Z"><title>PI-ALX, 5 min: +3,18 bod./dan nakon troškova, t +0,66</title></path>
+<path class="s1 bar" d="M220.3,214.5 L220.3,186.1 Q220.3,183.1 223.3,183.1 L225.6,183.1 Q228.6,183.1 228.6,186.1 L228.6,214.5 Z"><title>NRTZ MOM, 15 min: +2,12 bod./dan nakon troškova, t +0,63</title></path>
+<path class="s1 bar" d="M233.8,214.5 L233.8,187.1 Q233.8,184.1 236.8,184.1 L239.1,184.1 Q242.1,184.1 242.1,187.1 L242.1,214.5 Z"><title>TSMOM, 5 min: +3,06 bod./dan nakon troškova, t +0,61</title></path>
+<path class="s1 bar" d="M247.2,214.5 L247.2,190.5 Q247.2,187.5 250.2,187.5 L252.5,187.5 Q255.5,187.5 255.5,190.5 L255.5,214.5 Z"><title>TSMOM, 15 min: +2,61 bod./dan nakon troškova, t +0,54</title></path>
+<path class="s1 bar" d="M260.6,214.5 L260.6,193.5 Q260.6,190.5 263.6,190.5 L265.9,190.5 Q268.9,190.5 268.9,193.5 L268.9,214.5 Z"><title>NRTZ MA, 30 min: +1,62 bod./dan nakon troškova, t +0,48</title></path>
+<path class="s1 bar" d="M274.1,214.5 L274.1,194.5 Q274.1,191.5 277.1,191.5 L279.4,191.5 Q282.4,191.5 282.4,194.5 L282.4,214.5 Z"><title>Thomann CCI, 30 min: +2,24 bod./dan nakon troškova, t +0,46</title></path>
+<path class="s1 bar" d="M287.5,214.5 L287.5,195.0 Q287.5,192.0 290.5,192.0 L292.8,192.0 Q295.8,192.0 295.8,195.0 L295.8,214.5 Z"><title>PI-DRI, 15 min: +1,79 bod./dan nakon troškova, t +0,45</title></path>
+<path class="s1 bar" d="M300.9,214.5 L300.9,198.0 Q300.9,195.0 303.9,195.0 L306.2,195.0 Q309.2,195.0 309.2,198.0 L309.2,214.5 Z"><title>PI-PAR, 30 min: +1,97 bod./dan nakon troškova, t +0,39</title></path>
+<path class="s1 bar" d="M314.4,214.5 L314.4,200.0 Q314.4,197.0 317.4,197.0 L319.7,197.0 Q322.7,197.0 322.7,200.0 L322.7,214.5 Z"><title>PI-ALX, 15 min: +1,73 bod./dan nakon troškova, t +0,35</title></path>
+<path class="s1 bar" d="M327.8,214.5 L327.8,200.5 Q327.8,197.5 330.8,197.5 L333.1,197.5 Q336.1,197.5 336.1,200.5 L336.1,214.5 Z"><title>PI-DRM, 15 min: +1,67 bod./dan nakon troškova, t +0,34</title></path>
+<path class="s1 bar" d="M341.2,214.5 L341.2,201.5 Q341.2,198.5 344.2,198.5 L346.5,198.5 Q349.5,198.5 349.5,201.5 L349.5,214.5 Z"><title>Thomann CCI, 15 min: +1,59 bod./dan nakon troškova, t +0,32</title></path>
+<path class="s1 bar" d="M354.7,214.5 L354.7,203.0 Q354.7,200.0 357.7,200.0 L360.0,200.0 Q363.0,200.0 363.0,203.0 L363.0,214.5 Z"><title>PI-MAB, 30 min: +0,74 bod./dan nakon troškova, t +0,29</title></path>
+<path class="s1 bar" d="M368.1,214.5 L368.1,206.0 Q368.1,203.0 371.1,203.0 L373.4,203.0 Q376.4,203.0 376.4,206.0 L376.4,214.5 Z"><title>PI-DMC, 15 min: +1,16 bod./dan nakon troškova, t +0,23</title></path>
+<path class="s1 bar" d="M381.5,214.5 L381.5,207.0 Q381.5,204.0 384.5,204.0 L386.8,204.0 Q389.8,204.0 389.8,207.0 L389.8,214.5 Z"><title>PI-MII, 15 min: +1,02 bod./dan nakon troškova, t +0,21</title></path>
+<path class="s1 bar" d="M395.0,214.5 L395.0,209.0 Q395.0,206.0 398.0,206.0 L400.3,206.0 Q403.3,206.0 403.3,209.0 L403.3,214.5 Z"><title>NRTZ MA, 15 min: +0,60 bod./dan nakon troškova, t +0,17</title></path>
+<path class="s1 bar" d="M408.4,214.5 L408.4,209.5 Q408.4,206.5 411.4,206.5 L413.7,206.5 Q416.7,206.5 416.7,209.5 L416.7,214.5 Z"><title>PI-DRI, 5 min: +0,58 bod./dan nakon troškova, t +0,16</title></path>
+<path class="s1 bar" d="M421.8,214.5 L421.8,211.0 Q421.8,208.0 424.8,208.0 L427.1,208.0 Q430.1,208.0 430.1,211.0 L430.1,214.5 Z"><title>PI-DRP, 15 min: +0,52 bod./dan nakon troškova, t +0,13</title></path>
+<path class="s1 bar" d="M435.3,214.5 L435.3,211.7 Q435.3,209.0 438.0,209.0 L440.8,209.0 Q443.6,209.0 443.6,211.7 L443.6,214.5 Z"><title>PI-DRP, 30 min: +0,47 bod./dan nakon troškova, t +0,11</title></path>
+<path class="s1 bar" d="M448.7,214.5 L448.7,212.5 Q448.7,210.5 450.7,210.5 L455.0,210.5 Q457.0,210.5 457.0,212.5 L457.0,214.5 Z"><title>PI-ALX, 30 min: +0,42 bod./dan nakon troškova, t +0,08</title></path>
+<path class="s1 bar" d="M462.1,214.5 L462.1,212.5 Q462.1,210.5 464.1,210.5 L468.5,210.5 Q470.4,210.5 470.4,212.5 L470.4,214.5 Z"><title>PI-REF, 15 min: +0,36 bod./dan nakon troškova, t +0,08</title></path>
+<path class="s1 bar" d="M475.6,214.5 L475.6,213.0 Q475.6,211.5 477.0,211.5 L482.4,211.5 Q483.9,211.5 483.9,213.0 L483.9,214.5 Z"><title>PI-CHL, 30 min: +0,30 bod./dan nakon troškova, t +0,06</title></path>
+<path class="s1 bar neg" d="M489.0,214.5 L489.0,214.7 Q489.0,215.0 489.2,215.0 L497.1,215.0 Q497.3,215.0 497.3,214.7 L497.3,214.5 Z"><title>PI-REF, 5 min: -0,03 bod./dan nakon troškova, t -0,01</title></path>
+<path class="s1 bar neg" d="M502.4,214.5 L502.4,214.7 Q502.4,215.0 502.7,215.0 L510.5,215.0 Q510.7,215.0 510.7,214.7 L510.7,214.5 Z"><title>NRTZ OBV, 15 min: -0,03 bod./dan nakon troškova, t -0,01</title></path>
+<path class="s1 bar neg" d="M515.9,214.5 L515.9,215.5 Q515.9,216.5 516.8,216.5 L523.2,216.5 Q524.2,216.5 524.2,215.5 L524.2,214.5 Z"><title>Neely-Weller AR, 30 min: -0,16 bod./dan nakon troškova, t -0,04</title></path>
+<path class="s1 bar neg" d="M529.3,214.5 L529.3,221.4 Q529.3,224.4 532.3,224.4 L534.6,224.4 Q537.6,224.4 537.6,221.4 L537.6,214.5 Z"><title>PI-DRM, 5 min: -0,95 bod./dan nakon troškova, t -0,20</title></path>
+<path class="s1 bar neg" d="M542.7,214.5 L542.7,221.9 Q542.7,224.9 545.7,224.9 L548.0,224.9 Q551.0,224.9 551.0,221.9 L551.0,214.5 Z"><title>NRTZ OBV, 30 min: -0,73 bod./dan nakon troškova, t -0,21</title></path>
+<path class="s1 bar neg" d="M556.2,214.5 L556.2,223.9 Q556.2,226.9 559.2,226.9 L561.5,226.9 Q564.5,226.9 564.5,223.9 L564.5,214.5 Z"><title>Neely-Weller AR, 15 min: -1,24 bod./dan nakon troškova, t -0,25</title></path>
+<path class="s1 bar neg" d="M569.6,214.5 L569.6,224.4 Q569.6,227.4 572.6,227.4 L574.9,227.4 Q577.9,227.4 577.9,224.4 L577.9,214.5 Z"><title>TSMOM, 30 min: -1,41 bod./dan nakon troškova, t -0,26</title></path>
+<path class="s1 bar neg" d="M583.0,214.5 L583.0,225.9 Q583.0,228.9 586.0,228.9 L588.3,228.9 Q591.3,228.9 591.3,225.9 L591.3,214.5 Z"><title>PI-PAR, 15 min: -1,55 bod./dan nakon troškova, t -0,29</title></path>
+<path class="s1 bar neg" d="M596.5,214.5 L596.5,231.4 Q596.5,234.4 599.5,234.4 L601.8,234.4 Q604.8,234.4 604.8,231.4 L604.8,214.5 Z"><title>PI-MAB, 15 min: -0,95 bod./dan nakon troškova, t -0,40</title></path>
+<path class="s1 bar neg" d="M609.9,214.5 L609.9,232.9 Q609.9,235.9 612.9,235.9 L615.2,235.9 Q618.2,235.9 618.2,232.9 L618.2,214.5 Z"><title>PI-MII, 5 min: -2,11 bod./dan nakon troškova, t -0,43</title></path>
+<path class="s1 bar neg" d="M623.3,214.5 L623.3,236.4 Q623.3,239.4 626.3,239.4 L628.6,239.4 Q631.6,239.4 631.6,236.4 L631.6,214.5 Z"><title>PI-RNQ, 5 min: -2,14 bod./dan nakon troškova, t -0,50</title></path>
+<path class="s1 bar neg" d="M636.8,214.5 L636.8,237.9 Q636.8,240.9 639.8,240.9 L642.1,240.9 Q645.1,240.9 645.1,237.9 L645.1,214.5 Z"><title>PI-LSO, 5 min: -2,20 bod./dan nakon troškova, t -0,53</title></path>
+<path class="s1 bar neg" d="M650.2,214.5 L650.2,244.9 Q650.2,247.9 653.2,247.9 L655.5,247.9 Q658.5,247.9 658.5,244.9 L658.5,214.5 Z"><title>PI-DMC, 5 min: -3,23 bod./dan nakon troškova, t -0,67</title></path>
+<path class="s1 bar neg" d="M663.6,214.5 L663.6,253.3 Q663.6,256.3 666.6,256.3 L668.9,256.3 Q671.9,256.3 671.9,253.3 L671.9,214.5 Z"><title>PI-CHL, 5 min: -4,18 bod./dan nakon troškova, t -0,84</title></path>
+<path class="s1 bar neg" d="M677.1,214.5 L677.1,256.3 Q677.1,259.3 680.1,259.3 L682.4,259.3 Q685.4,259.3 685.4,256.3 L685.4,214.5 Z"><title>NRTZ MOM, 5 min: -3,48 bod./dan nakon troškova, t -0,90</title></path>
+<path class="s1 bar neg" d="M690.5,214.5 L690.5,258.3 Q690.5,261.3 693.5,261.3 L695.8,261.3 Q698.8,261.3 698.8,258.3 L698.8,214.5 Z"><title>Thomann CCI, 5 min: -4,52 bod./dan nakon troškova, t -0,94</title></path>
+<path class="s1 bar neg" d="M703.9,214.5 L703.9,259.3 Q703.9,262.3 706.9,262.3 L709.2,262.3 Q712.2,262.3 712.2,259.3 L712.2,214.5 Z"><title>PI-DRP, 5 min: -3,62 bod./dan nakon troškova, t -0,96</title></path>
+<path class="s1 bar neg" d="M717.4,214.5 L717.4,266.8 Q717.4,269.8 720.4,269.8 L722.7,269.8 Q725.7,269.8 725.7,266.8 L725.7,214.5 Z"><title>PI-DRM, 30 min: -6,55 bod./dan nakon troškova, t -1,11</title></path>
+<path class="s1 bar neg" d="M730.8,214.5 L730.8,271.8 Q730.8,274.8 733.8,274.8 L736.1,274.8 Q739.1,274.8 739.1,271.8 L739.1,214.5 Z"><title>Thomann RSI, 30 min: -6,65 bod./dan nakon troškova, t -1,21</title></path>
+<path class="s1 bar neg" d="M744.2,214.5 L744.2,271.8 Q744.2,274.8 747.2,274.8 L749.5,274.8 Q752.5,274.8 752.5,271.8 L752.5,214.5 Z"><title>Thomann CMO, 15 min: -6,06 bod./dan nakon troškova, t -1,21</title></path>
+<path class="s1 bar neg" d="M757.7,214.5 L757.7,275.8 Q757.7,278.8 760.7,278.8 L763.0,278.8 Q766.0,278.8 766.0,275.8 L766.0,214.5 Z"><title>Thomann RSI, 15 min: -6,56 bod./dan nakon troškova, t -1,29</title></path>
+<path class="s1 bar neg" d="M771.1,214.5 L771.1,276.8 Q771.1,279.8 774.1,279.8 L776.4,279.8 Q779.4,279.8 779.4,276.8 L779.4,214.5 Z"><title>Thomann CMO, 30 min: -6,82 bod./dan nakon troškova, t -1,31</title></path>
+<path class="s1 bar neg" d="M784.5,214.5 L784.5,284.2 Q784.5,287.2 787.5,287.2 L789.8,287.2 Q792.8,287.2 792.8,284.2 L792.8,214.5 Z"><title>PI-MAB, 5 min: -2,26 bod./dan nakon troškova, t -1,46</title></path>
+<path class="s1 bar neg" d="M798.0,214.5 L798.0,293.2 Q798.0,296.2 801.0,296.2 L803.3,296.2 Q806.3,296.2 806.3,293.2 L806.3,214.5 Z"><title>NRTZ MA, 5 min: -5,95 bod./dan nakon troškova, t -1,64</title></path>
+<path class="s1 bar neg" d="M811.4,214.5 L811.4,297.7 Q811.4,300.7 814.4,300.7 L816.7,300.7 Q819.7,300.7 819.7,297.7 L819.7,214.5 Z"><title>Thomann CMO, 5 min: -8,12 bod./dan nakon troškova, t -1,73</title></path>
+<path class="s1 bar neg" d="M824.8,214.5 L824.8,297.7 Q824.8,300.7 827.8,300.7 L830.1,300.7 Q833.1,300.7 833.1,297.7 L833.1,214.5 Z"><title>Neely-Weller AR, 5 min: -9,05 bod./dan nakon troškova, t -1,73</title></path>
+<path class="s1 bar neg" d="M838.3,214.5 L838.3,301.7 Q838.3,304.7 841.3,304.7 L843.6,304.7 Q846.6,304.7 846.6,301.7 L846.6,214.5 Z"><title>PI-PAR, 5 min: -8,57 bod./dan nakon troškova, t -1,81</title></path>
+<path class="s1 bar neg" d="M851.7,214.5 L851.7,312.2 Q851.7,315.2 854.7,315.2 L857.0,315.2 Q860.0,315.2 860.0,312.2 L860.0,214.5 Z"><title>Thomann RSI, 5 min: -9,50 bod./dan nakon troškova, t -2,02</title></path>
+<path class="s1 bar neg" d="M865.1,214.5 L865.1,338.6 Q865.1,341.6 868.1,341.6 L870.4,341.6 Q873.4,341.6 873.4,338.6 L873.4,214.5 Z"><title>NRTZ OBV, 5 min: -9,15 bod./dan nakon troškova, t -2,55</title></path>
+<text class="label" x="72" y="123.2">+1,67  PI-DMC, 30 min</text>
+<text class="label" x="874" y="361.6" text-anchor="end">NRTZ OBV, 5 min  -2,55</text>
+<text class="axis-title" x="473.0" y="406" text-anchor="middle">60 pravila (20 indikatora × 5, 15 i 30-minutni barovi), od najboljeg do najgoreg</text>
+<text class="axis-title" transform="translate(18 202.0) rotate(-90)" text-anchor="middle">t-statistika, nakon troškova</text>
+</svg>
