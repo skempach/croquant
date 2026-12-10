@@ -279,7 +279,20 @@ figcaption { font-size: 14px; color: var(--ink-2); margin-top: 10px; }
 .tape-inner { display: flex; align-items: center; gap: 16px; min-height: 52px; }
 .tape-title { flex: none; font-family: var(--display); font-weight: 600; font-size: 15px; color: var(--ink); text-decoration: none; white-space: nowrap; }
 .tape-title::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 8px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-3px) rotate(-45deg); }
-.tape-list { list-style: none; margin: 0; padding: 9px 5px; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; }
+/* The pills scroll sideways: by swipe, trackpad, mouse wheel (site.js) or the arrow buttons. */
+.tape-scroll { position: relative; flex: 1 1 auto; min-width: 0; display: flex; align-items: center; }
+.tape-list { flex: 1 1 auto; min-width: 0; list-style: none; margin: 0; padding: 9px 5px; display: flex; gap: 8px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; scroll-snap-type: x proximity; scroll-padding-inline: 5px; scroll-behavior: smooth; }
+.tape-scroll.can-prev .tape-list { -webkit-mask-image: linear-gradient(to right, transparent, #000 48px); mask-image: linear-gradient(to right, transparent, #000 48px); }
+.tape-scroll.can-next .tape-list { -webkit-mask-image: linear-gradient(to left, transparent, #000 48px); mask-image: linear-gradient(to left, transparent, #000 48px); }
+.tape-scroll.can-prev.can-next .tape-list { -webkit-mask-image: linear-gradient(to right, transparent, #000 48px, #000 calc(100% - 48px), transparent); mask-image: linear-gradient(to right, transparent, #000 48px, #000 calc(100% - 48px), transparent); }
+.tape-arrow { position: absolute; top: 50%; z-index: 1; width: 30px; height: 30px; margin-top: -15px; border: 1px solid var(--rule); border-radius: 50%; background: var(--bg); color: var(--ink); cursor: pointer; display: grid; place-items: center; padding: 0; }
+.tape-arrow[hidden] { display: none; }
+.tape-arrow::before { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; }
+.tape-prev { left: 0; } .tape-prev::before { transform: translateX(2px) rotate(135deg); }
+.tape-next { right: 0; } .tape-next::before { transform: translateX(-2px) rotate(-45deg); }
+.tape-arrow:hover { border-color: var(--ink); }
+.tape-arrow:focus-visible { outline: 2px solid var(--alarm); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .tape-list { scroll-behavior: auto; } }
 .tape-list::-webkit-scrollbar { display: none; }
 .tape-list > li { flex: none; }
 .tape-pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 6px; background: var(--pill-bg); color: var(--pill-ink); text-decoration: none; font-size: 14px; line-height: 1.2; white-space: nowrap; scroll-snap-align: start; transition: transform .15s ease, box-shadow .15s ease; }

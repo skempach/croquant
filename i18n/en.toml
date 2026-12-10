@@ -44,6 +44,8 @@ way3_title = "Suggest a claim"
 way3_text = "Seen a strategy that sounds too good? Send the public link and it may be tested next."
 
 tape_title = "Latest verdicts"
+tape_prev = "Scroll to newer verdicts"
+tape_next = "Scroll to older verdicts"
 tested_prefix = "Tested"
 month_1 = "Jan"
 month_2 = "Feb"

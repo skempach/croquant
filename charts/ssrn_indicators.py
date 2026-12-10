@@ -97,6 +97,37 @@ SYSTEMS = [
 P6_YEARS = [(2019, 3.6, "D"), (2020, -0.7, "D"), (2021, 3.2, "D"), (2022, 15.6, "D"),
             (2023, 0.5, "V"), (2024, 0.5, "V"), (2025, -1.4, "V"), (2026, -14.8, "V")]
 
+
+# ---- Running total, month-end, pts (1 contract split across the systems, after 1.25 pt costs) ----
+# NOT copied from a report: computed for this page (2026-12-10) by re-running the study's own session_pnl()
+# from evaluate.py on its cached 30-min bars and positions, read-only. Check: the daily averages it gives
+# match portfolio_V.md exactly (P6 +5.82 over 825 days / -2.97 over 923; P12 +2.69 / -2.43).
+CUM_START = (2019, 9)   # first month; one value per month to 2026-09
+P6_CUM = [
+    72.9, 515.3, 364.6, 266.5, 513.1, 765.5, 669.5, 1271.8, 688.2, 928.5,
+    615.4, 723.1, 575.5, 510.1, 488.1, 97.9, -458.2, -286.2, -222.5, 82.5,
+    392.3, 631.6, 706.5, 666.6, 637.0, 765.8, 343.6, 907.9, 201.3, 1057.1,
+    1788.3, 2967.9, 2865.0, 3676.6, 3476.9, 4082.9, 4303.8, 4810.5, 4598.9, 4798.8,
+    4996.7, 4695.0, 4160.7, 3715.7, 4309.5, 4717.9, 4363.3, 4842.3, 4432.2, 4492.0,
+    4879.8, 4915.0, 5479.5, 5228.3, 5135.1, 5007.9, 4225.0, 4590.4, 5503.4, 4708.6,
+    3982.4, 4423.2, 4404.4, 5048.1, 4860.9, 4790.5, 5431.8, 6691.3, 5324.6, 5246.2,
+    4716.0, 5309.7, 4677.5, 5283.1, 5626.9, 4695.7, 3551.4, 3122.9, 4528.6, 4821.1,
+    4300.9, 3944.4, 3325.7, 2579.6, 2053.3,
+]
+P12_CUM = [
+    81.8, 388.6, 259.3, 171.1, 358.4, 557.9, -364.5, 31.5, -313.9, 63.0,
+    -31.7, 94.8, -122.7, -326.9, -299.5, -630.8, -1013.1, -958.3, -1124.3, -852.6,
+    -597.5, -277.4, -302.7, -414.4, -559.6, -428.2, -760.3, -242.4, -659.6, -154.7,
+    339.5, 1255.3, 1355.5, 1613.2, 1567.6, 2012.7, 2170.4, 2414.7, 2233.0, 2216.7,
+    2560.1, 2144.5, 2014.4, 1797.5, 2164.0, 2353.5, 2101.5, 2458.9, 2166.0, 2105.2,
+    2539.3, 2588.1, 2942.3, 2553.6, 2366.2, 2385.4, 1535.1, 1722.1, 2392.4, 1965.6,
+    1110.7, 1281.6, 1168.0, 1949.2, 1725.5, 1824.8, 2037.8, 3994.6, 2987.3, 2797.9,
+    2272.5, 2638.0, 1995.6, 2479.8, 2454.5, 1797.4, 804.4, 631.1, 1846.7, 2275.7,
+    1779.9, 1181.5, 1001.5, 489.0, -27.6,
+]
+assert len(P6_CUM) == len(P12_CUM) == 85
+SEALED_FROM = 40       # index of 2023-01, the first sealed month
+
 NAMES = {"nrtz_ma": "NRTZ MA", "nrtz_mom": "NRTZ MOM", "nrtz_obv": "NRTZ OBV", "nw_ar": "Neely-Weller AR",
          "tsmom": "TSMOM", "th_rsi": "Thomann RSI", "th_cmo": "Thomann CMO", "th_cci": "Thomann CCI"}
 
@@ -136,6 +167,16 @@ T = {
         "yr_y": "Points per day after costs",
         "yr_tip": "{yr}: {v} pts/day ({kind})", "yr_in": "in-sample", "yr_out": "sealed test",
         "yr_csv": ["year", "pts/day after costs", "period", "source"],
+        "cv_title": "Running total of the two portfolios, September 2019 to September 2026",
+        "cv_desc": "Line chart. The chosen portfolio P6 drifts around zero until 2022, jumps to about 4,800 "
+                   "points by the end of 2022, then gives back about 2,700 points on the sealed years and ends "
+                   "at +2,053. The unselected P12 ends at -28.",
+        "cv_p6": "P6: six systems chosen on 2019-2022", "cv_p12": "P12: all 12 systems, no selection",
+        "cv_sealed": "Sealed years: tested once →", "cv_chosen": "← Chosen on these years",
+        "cv_y": "Points, running total, after costs",
+        "cv_tip": "{name}, end of {m}: {v} pts",
+        "cv_csv": ["month", "P6 running total pts", "P12 running total pts", "source"],
+        "cv_src": "computed for this page from the study's own P&L code and cached data; averages match portfolio_V.md",
     },
     "hr": {
         "st_title": "Svih 60 pravila na razdoblju 2019.-2022., poredano po t-statistici",
@@ -168,6 +209,16 @@ T = {
         "yr_y": "Bodova po danu nakon troškova",
         "yr_tip": "{yr}.: {v} bod./dan ({kind})", "yr_in": "in-sample", "yr_out": "zapečaćeni test",
         "yr_csv": ["godina", "bod./dan nakon troškova", "razdoblje", "izvor"],
+        "cv_title": "Kumulativni zbroj dvaju portfelja, rujan 2019. do rujan 2026.",
+        "cv_desc": "Linijski graf. Izabrani portfelj P6 vrti se oko nule do 2022., skoči na oko 4.800 bodova "
+                   "do kraja 2022., a zatim na zapečaćenim godinama vrati oko 2.700 bodova i završi na +2.053. "
+                   "Neizabrani P12 završava na -28.",
+        "cv_p6": "P6: šest sustava izabranih na 2019.-2022.", "cv_p12": "P12: svih 12 sustava, bez izbora",
+        "cv_sealed": "Zapečaćene godine: testirano jednom →", "cv_chosen": "← Izabrano na ovim godinama",
+        "cv_y": "Bodovi, kumulativno, nakon troškova",
+        "cv_tip": "{name}, kraj {m}: {v} bod.",
+        "cv_csv": ["mjesec", "P6 kumulativno bod.", "P12 kumulativno bod.", "izvor"],
+        "cv_src": "izračunato za ovu stranicu vlastitim kodom istraživanja i njegovim spremljenim podacima; prosjeci odgovaraju portfolio_V.md",
     },
 }
 
@@ -321,12 +372,76 @@ def years(lang: str) -> None:
                for yr, val, p in P6_YEARS])
 
 
+def month(i: int) -> tuple[int, int]:
+    y, m = divmod(CUM_START[0] * 12 + CUM_START[1] - 1 + i, 12)
+    return y, m + 1
+
+
+def curve(lang: str) -> None:
+    t = T[lang]
+    w, h = 900, 420
+    left, right, top, bottom = 76, 70, 70, 50
+    pw, ph = w - left - right, h - top - bottom
+    ymin, ymax = -2000.0, 7000.0
+    n = len(P6_CUM)
+
+    def X(i: float) -> float:
+        return left + pw * i / (n - 1)
+
+    def Y(v: float) -> float:
+        return top + ph * (ymax - v) / (ymax - ymin)
+
+    def ym(i: int) -> str:
+        y, m = month(i)
+        return f"{y}-{m:02d}"
+
+    s = svg_open(w, h, t["cv_title"], t["cv_desc"], "p6-curve")
+    s.append('<line class="s1" x1="20" y1="22" x2="42" y2="22" stroke-width="2.5"/>')
+    s.append(f'<text class="legend" x="50" y="27">{escape(t["cv_p6"])}</text>')
+    s.append('<line class="s3" x1="430" y1="22" x2="452" y2="22" stroke-width="2" stroke-dasharray="5 4"/>')
+    s.append(f'<text class="legend" x="460" y="27">{escape(t["cv_p12"])}</text>')
+    v = ymin
+    while v <= ymax + 1e-9:
+        c = "zero" if abs(v) < 1e-9 else "grid"
+        s.append(f'<line class="{c}" x1="{left}" x2="{left + pw}" y1="{Y(v):.1f}" y2="{Y(v):.1f}"/>')
+        s.append(f'<text class="tick" x="{left - 8}" y="{Y(v) + 5:.1f}" text-anchor="end">'
+                 f'{num(v, "+,.0f", lang) if v else "0"}</text>')
+        v += 1000
+    for i in range(n):
+        y, m = month(i)
+        if m == 1:
+            s.append(f'<text class="tick" x="{X(i):.1f}" y="{top + ph + 22}" text-anchor="middle">'
+                     f'{y if lang == "en" else f"{y}."}</text>')
+    xs = X(SEALED_FROM - 0.5)
+    s.append(f'<line class="zero" x1="{xs:.1f}" x2="{xs:.1f}" y1="{top - 14}" y2="{top + ph}" stroke-dasharray="6 4" stroke-width="1.5"/>')
+    s.append(f'<text class="tick" x="{xs + 8:.1f}" y="{top - 2}">{escape(t["cv_sealed"])}</text>')
+    s.append(f'<text class="tick" x="{xs - 8:.1f}" y="{top - 2}" text-anchor="end">{escape(t["cv_chosen"])}</text>')
+    for vals, cls, nm in ((P12_CUM, "s3", "P12"), (P6_CUM, "s1", "P6")):
+        d = "M" + " L".join(f"{X(i):.1f},{Y(v):.1f}" for i, v in enumerate(vals))
+        s.append(f'<path class="{cls}" d="{d}"/>')
+        tip = t["cv_tip"].format(name=nm, m=ym(n - 1), v=num(vals[-1], "+,.1f", lang))
+        s.append(f'<circle class="{cls}" cx="{X(n - 1):.1f}" cy="{Y(vals[-1]):.1f}" r="5"><title>{escape(tip)}</title></circle>')
+        s.append(f'<text class="label" x="{X(n - 1) + 10:.1f}" y="{Y(vals[-1]) + 5:.1f}">{num(vals[-1], "+,.0f", lang)}</text>')
+    i = SEALED_FROM - 1
+    tip = t["cv_tip"].format(name="P6", m=ym(i), v=num(P6_CUM[i], "+,.1f", lang))
+    s.append(f'<circle class="s1" cx="{X(i):.1f}" cy="{Y(P6_CUM[i]):.1f}" r="5"><title>{escape(tip)}</title></circle>')
+    s.append(f'<text class="label" x="{X(i) - 10:.1f}" y="{Y(P6_CUM[i]) - 12:.1f}" text-anchor="end">'
+             f'{num(P6_CUM[i], "+,.0f", lang)}</text>')
+    s.append(f'<text class="axis-title" transform="translate(18 {top + ph / 2}) rotate(-90)" '
+             f'text-anchor="middle">{escape(t["cv_y"])}</text>')
+    s.append("</svg>")
+    write_svg(OUT, "p6-curve", lang, "\n".join(s))
+    write_csv(OUT, "p6-curve", lang, t["cv_csv"],
+              [[ym(i), num(a, ".1f", lang), num(b, ".1f", lang), t["cv_src"]] for i, (a, b) in enumerate(zip(P6_CUM, P12_CUM))])
+
+
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     for lang in LANGS:
         screen_t(lang)
         d_vs_v(lang)
         years(lang)
+        curve(lang)
     print("charts written to", OUT.name)
 
 

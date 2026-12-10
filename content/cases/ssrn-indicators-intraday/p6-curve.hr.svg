@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="p6-curve-t p6-curve-d">
+<title id="p6-curve-t">Kumulativni zbroj dvaju portfelja, rujan 2019. do rujan 2026.</title><desc id="p6-curve-d">Linijski graf. Izabrani portfelj P6 vrti se oko nule do 2022., skoči na oko 4.800 bodova do kraja 2022., a zatim na zapečaćenim godinama vrati oko 2.700 bodova i završi na +2.053. Neizabrani P12 završava na -28.</desc>
+<line class="s1" x1="20" y1="22" x2="42" y2="22" stroke-width="2.5"/>
+<text class="legend" x="50" y="27">P6: šest sustava izabranih na 2019.-2022.</text>
+<line class="s3" x1="430" y1="22" x2="452" y2="22" stroke-width="2" stroke-dasharray="5 4"/>
+<text class="legend" x="460" y="27">P12: svih 12 sustava, bez izbora</text>
+<line class="grid" x1="76" x2="830" y1="370.0" y2="370.0"/>
+<text class="tick" x="68" y="375.0" text-anchor="end">-2.000</text>
+<line class="grid" x1="76" x2="830" y1="336.7" y2="336.7"/>
+<text class="tick" x="68" y="341.7" text-anchor="end">-1.000</text>
+<line class="zero" x1="76" x2="830" y1="303.3" y2="303.3"/>
+<text class="tick" x="68" y="308.3" text-anchor="end">0</text>
+<line class="grid" x1="76" x2="830" y1="270.0" y2="270.0"/>
+<text class="tick" x="68" y="275.0" text-anchor="end">+1.000</text>
+<line class="grid" x1="76" x2="830" y1="236.7" y2="236.7"/>
+<text class="tick" x="68" y="241.7" text-anchor="end">+2.000</text>
+<line class="grid" x1="76" x2="830" y1="203.3" y2="203.3"/>
+<text class="tick" x="68" y="208.3" text-anchor="end">+3.000</text>
+<line class="grid" x1="76" x2="830" y1="170.0" y2="170.0"/>
+<text class="tick" x="68" y="175.0" text-anchor="end">+4.000</text>
+<line class="grid" x1="76" x2="830" y1="136.7" y2="136.7"/>
+<text class="tick" x="68" y="141.7" text-anchor="end">+5.000</text>
+<line class="grid" x1="76" x2="830" y1="103.3" y2="103.3"/>
+<text class="tick" x="68" y="108.3" text-anchor="end">+6.000</text>
+<line class="grid" x1="76" x2="830" y1="70.0" y2="70.0"/>
+<text class="tick" x="68" y="75.0" text-anchor="end">+7.000</text>
+<text class="tick" x="111.9" y="392" text-anchor="middle">2020.</text>
+<text class="tick" x="219.6" y="392" text-anchor="middle">2021.</text>
+<text class="tick" x="327.3" y="392" text-anchor="middle">2022.</text>
+<text class="tick" x="435.0" y="392" text-anchor="middle">2023.</text>
+<text class="tick" x="542.8" y="392" text-anchor="middle">2024.</text>
+<text class="tick" x="650.5" y="392" text-anchor="middle">2025.</text>
+<text class="tick" x="758.2" y="392" text-anchor="middle">2026.</text>
+<line class="zero" x1="430.6" x2="430.6" y1="56" y2="370" stroke-dasharray="6 4" stroke-width="1.5"/>
+<text class="tick" x="438.6" y="68">Zapečaćene godine: testirano jednom →</text>
+<text class="tick" x="422.6" y="68" text-anchor="end">← Izabrano na ovim godinama</text>
+<path class="s3" d="M76.0,300.6 L85.0,290.4 L94.0,294.7 L102.9,297.6 L111.9,291.4 L120.9,284.7 L129.9,315.5 L138.8,302.3 L147.8,313.8 L156.8,301.2 L165.8,304.4 L174.7,300.2 L183.7,307.4 L192.7,314.2 L201.7,313.3 L210.6,324.4 L219.6,337.1 L228.6,335.3 L237.6,340.8 L246.5,331.8 L255.5,323.2 L264.5,312.6 L273.5,313.4 L282.5,317.1 L291.4,322.0 L300.4,317.6 L309.4,328.7 L318.4,311.4 L327.3,325.3 L336.3,308.5 L345.3,292.0 L354.3,261.5 L363.2,258.1 L372.2,249.6 L381.2,251.1 L390.2,236.2 L399.1,231.0 L408.1,222.8 L417.1,228.9 L426.1,229.4 L435.0,218.0 L444.0,231.8 L453.0,236.2 L462.0,243.4 L471.0,231.2 L479.9,224.9 L488.9,233.3 L497.9,221.4 L506.9,231.1 L515.8,233.2 L524.8,218.7 L533.8,217.1 L542.8,205.3 L551.7,218.2 L560.7,224.5 L569.7,223.8 L578.7,252.2 L587.6,245.9 L596.6,223.6 L605.6,237.8 L614.6,266.3 L623.5,260.6 L632.5,264.4 L641.5,238.4 L650.5,245.8 L659.5,242.5 L668.4,235.4 L677.4,170.2 L686.4,203.8 L695.4,210.1 L704.3,227.6 L713.3,215.4 L722.3,236.8 L731.3,220.7 L740.2,221.5 L749.2,243.4 L758.2,276.5 L767.2,282.3 L776.1,241.8 L785.1,227.5 L794.1,244.0 L803.1,263.9 L812.0,269.9 L821.0,287.0 L830.0,304.3"/>
+<circle class="s3" cx="830.0" cy="304.3" r="5"><title>P12, kraj 9. 2026.: -27,6 bod.</title></circle>
+<text class="label" x="840.0" y="309.3">-28</text>
+<path class="s1" d="M76.0,300.9 L85.0,286.2 L94.0,291.2 L102.9,294.4 L111.9,286.2 L120.9,277.8 L129.9,281.0 L138.8,260.9 L147.8,280.4 L156.8,272.4 L165.8,282.8 L174.7,279.2 L183.7,284.1 L192.7,286.3 L201.7,287.1 L210.6,300.1 L219.6,318.6 L228.6,312.9 L237.6,310.8 L246.5,300.6 L255.5,290.3 L264.5,282.3 L273.5,279.8 L282.5,281.1 L291.4,282.1 L300.4,277.8 L309.4,291.9 L318.4,273.1 L327.3,296.6 L336.3,268.1 L345.3,243.7 L354.3,204.4 L363.2,207.8 L372.2,180.8 L381.2,187.4 L390.2,167.2 L399.1,159.9 L408.1,143.0 L417.1,150.0 L426.1,143.4 L435.0,136.8 L444.0,146.8 L453.0,164.6 L462.0,179.5 L471.0,159.7 L479.9,146.1 L488.9,157.9 L497.9,141.9 L506.9,155.6 L515.8,153.6 L524.8,140.7 L533.8,139.5 L542.8,120.7 L551.7,129.1 L560.7,132.2 L569.7,136.4 L578.7,162.5 L587.6,150.3 L596.6,119.9 L605.6,146.4 L614.6,170.6 L623.5,155.9 L632.5,156.5 L641.5,135.1 L650.5,141.3 L659.5,143.7 L668.4,122.3 L677.4,80.3 L686.4,125.8 L695.4,128.5 L704.3,146.1 L713.3,126.3 L722.3,147.4 L731.3,127.2 L740.2,115.8 L749.2,146.8 L758.2,185.0 L767.2,199.2 L776.1,152.4 L785.1,142.6 L794.1,160.0 L803.1,171.9 L812.0,192.5 L821.0,217.3 L830.0,234.9"/>
+<circle class="s1" cx="830.0" cy="234.9" r="5"><title>P6, kraj 9. 2026.: +2.053,3 bod.</title></circle>
+<text class="label" x="840.0" y="239.9">+2.053</text>
+<circle class="s1" cx="426.1" cy="143.4" r="5"><title>P6, kraj 12. 2022.: +4.798,8 bod.</title></circle>
+<text class="label" x="416.1" y="131.4" text-anchor="end">+4.799</text>
+<text class="axis-title" transform="translate(18 220.0) rotate(-90)" text-anchor="middle">Bodovi, kumulativno, nakon troškova</text>
+</svg>

@@ -143,6 +143,8 @@ uglavnom iz 2022.
 Bodovi po danu nakon 1,25 boda troškova, jedan ugovor podijeljen jednako na sustave. Oba portfelja
 gube čak i prije troškova.
 
+{{< chart svg="p6-curve.svg" data="p6-curve.csv" caption="Kumulativni zbroj bodova nakon troškova za oba portfelja, jedan ugovor podijeljen jednako na sustave, mjesec po mjesec od rujna 2019. do rujna 2026. Puna linija: P6, šest sustava izabranih na 2019.-2022. Isprekidana: P12, svih 12 bez izbora. Lijevo od isprekidane okomite linije su godine na kojima je izabrano šest sustava; desno su zapečaćene godine, pokrenute jednom. P6 je krajem 2022. stajao na +4.799, a završio na +2.053; P12 je završio na -28. Izračunato za ovu stranicu ponovnim pokretanjem vlastitog P&L koda istraživanja na njegovim spremljenim podacima; dnevni prosjeci točno odgovaraju izvještaju istraživanja." >}}
+
 {{< chart svg="p6-years.svg" data="p6-years.csv" caption="Prosječni bodovi po danu nakon troškova portfelja P6, po kalendarskoj godini. Crveno: 2019. (od 13. rujna) do 2022., godine na kojima je izabrano šest sustava. Crno: zapečaćene godine 2023. do 2026. (do 18. rujna), pokrenute jednom. Većina in-sample profita je iz 2022." >}}
 
 ## Zašto nije prošlo
@@ -201,6 +203,7 @@ Svi brojevi dolaze iz plana, dodatka i izvještaja istraživanja, koje je napisa
 | P6 i P12, zapisano očekivanje, 62 pokušaja | PROTOCOL_V2.md |
 | Rezultati P6 i P12, t, prije troškova, godine, svaki sustav na oba razdoblja | portfolio_V.md |
 | Koji indikator dolazi iz kojeg rada; SSRN brojevi | SOURCE.md (bilješke istraživanja) |
+| Kumulativni zbrojevi u linijskom grafu (+4.799, +2.053, -28) | Izračunato za ovu stranicu vlastitim P&L kodom istraživanja i spremljenim podacima; dnevni prosjeci točno odgovaraju portfolio_V.md |
 | Nema odstupanja | DEVIATIONS.md |
 | Što zaključuju sami radovi (bez navedenih brojeva) | Sažeci radova |
 

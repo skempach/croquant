@@ -5,6 +5,8 @@
 <div class="tape" role="region" aria-label="{{ i18n "tape_title" }}">
   <div class="wrap tape-inner">
     <a class="tape-title" href="{{ "cases/" | relLangURL }}">{{ i18n "tape_title" }}</a>
+    <div class="tape-scroll">
+    <button class="tape-arrow tape-prev" type="button" aria-label="{{ i18n "tape_prev" }}" hidden></button>
     <ul class="tape-list">
     {{- range .ByDate.Reverse -}}
       {{- $v := index hugo.Data.verdicts .Params.verdict -}}
@@ -16,6 +18,8 @@
       </a></li>
     {{- end -}}
     </ul>
+    <button class="tape-arrow tape-next" type="button" aria-label="{{ i18n "tape_next" }}" hidden></button>
+    </div>
   </div>
 </div>
 {{- end -}}

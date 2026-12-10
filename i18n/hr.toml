@@ -45,6 +45,8 @@ way3_title = "Predloži tvrdnju"
 way3_text = "Znaš za strategiju koja zvuči predobro da bi bila istinita? Pošalji javnu poveznicu i možda je sljedeća na testu."
 
 tape_title = "Najnovije presude"
+tape_prev = "Pomakni na novije presude"
+tape_next = "Pomakni na starije presude"
 tested_prefix = "Testirano:"
 month_1 = "siječanj"
 month_2 = "veljača"

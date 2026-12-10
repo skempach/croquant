@@ -143,6 +143,8 @@ mostly from 2022.
 Points per day after 1.25 points of costs, one contract split equally across the systems. Both
 portfolios lose even before costs.
 
+{{< chart svg="p6-curve.svg" data="p6-curve.csv" caption="Running total of points after costs for both portfolios, one contract split equally across the systems, month by month from September 2019 to September 2026. Solid: P6, the six systems chosen on 2019-2022. Dashed: P12, all 12 without selection. Left of the dashed vertical line are the years the six were chosen on; right of it, the sealed years, run once. P6 stood at +4,799 at the end of 2022 and finished at +2,053; P12 finished at -28. Computed for this page by re-running the study's own P&L code on its saved data; the daily averages match the study's report exactly." >}}
+
 {{< chart svg="p6-years.svg" data="p6-years.csv" caption="The P6 portfolio's average points per day after costs, by calendar year. Red: 2019 (from 13 September) to 2022, the years the six systems were chosen on. Black: the sealed years 2023 to 2026 (to 18 September), run once. Most of the in-sample profit is 2022." >}}
 
 ## Why it failed
@@ -199,6 +201,7 @@ All numbers come from the study's plan, amendment and reports, written by its co
 | P6 and P12, the written expectation, 62 trials | PROTOCOL_V2.md |
 | P6 and P12 results, t, before costs, years, each system on both periods | portfolio_V.md |
 | Which indicator comes from which paper; SSRN numbers | SOURCE.md (study notes) |
+| Running totals in the line chart (+4,799, +2,053, -28) | Computed for this page with the study's own P&L code and saved data; its daily averages match portfolio_V.md exactly |
 | No deviations | DEVIATIONS.md |
 | What the papers themselves conclude (no numbers quoted) | The papers' abstracts |
 

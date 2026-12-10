@@ -16,6 +16,7 @@ from the study.
 
 | Case | Verdict | What went wrong |
 |---|---|---|
+| [Twenty indicators from five SSRN papers, traded intraday](https://skempach.github.io/croquant/cases/ssrn-indicators-intraday/) | Rejected | 60 tries, none passed; the best-looking group lost money on sealed years ([multiple testing](https://skempach.github.io/croquant/failure-modes/multiple-testing/)) |
 | [Volume profile mean reversion](https://skempach.github.io/croquant/cases/volume-profile-look-ahead/) | Rejected | The backtest's target used data from later in the day ([look-ahead bias](https://skempach.github.io/croquant/failure-modes/look-ahead/)) |
 | [Overnight high gets touched 80% of the time](https://skempach.github.io/croquant/cases/onbox-overnight-high/) | No edge | True, but so is any level at the same distance ([base-rate illusion](https://skempach.github.io/croquant/failure-modes/base-rate/)) |
 | [Opening-range breakout with a 5-point trailing stop](https://skempach.github.io/croquant/cases/orb-trailing-stop/) | Rejected | 1-minute bars invented the profit; real ticks erased it ([bar-resolution artifact](https://skempach.github.io/croquant/failure-modes/bar-resolution/)) |

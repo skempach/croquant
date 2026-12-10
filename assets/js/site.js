@@ -36,6 +36,39 @@
     update();
   }
 
+  // Latest-verdicts bar: arrows and faded edges when the pills overflow; the mouse wheel scrolls it sideways.
+  for (const box of document.querySelectorAll('.tape-scroll')) {
+    const list = box.querySelector('.tape-list');
+    const prev = box.querySelector('.tape-prev');
+    const next = box.querySelector('.tape-next');
+    const sync = () => {
+      const max = list.scrollWidth - list.clientWidth;
+      const p = list.scrollLeft > 2, n = list.scrollLeft < max - 2;
+      prev.hidden = !p; next.hidden = !n;
+      box.classList.toggle('can-prev', p); box.classList.toggle('can-next', n);
+    };
+    const step = dir => list.scrollBy({ left: dir * list.clientWidth * 0.8 });
+    prev.addEventListener('click', () => step(-1));
+    next.addEventListener('click', () => step(1));
+    list.addEventListener('scroll', sync, { passive: true });
+    list.addEventListener('wheel', e => {
+      if (list.scrollWidth <= list.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+      const max = list.scrollWidth - list.clientWidth;
+      if ((e.deltaY < 0 && list.scrollLeft <= 0) || (e.deltaY > 0 && list.scrollLeft >= max)) return;
+      e.preventDefault();
+      list.scrollBy({ left: e.deltaY, behavior: 'instant' });
+    }, { passive: false });
+    addEventListener('resize', sync);
+    const cur = list.querySelector('[aria-current]');
+    if (cur) {
+      // Bring the current case into view only when it is off screen; otherwise start at the newest.
+      const r = cur.getBoundingClientRect(), b = list.getBoundingClientRect();
+      const left = r.right > b.right ? list.scrollLeft + r.left - b.left - (b.width - r.width) / 2 : 0;
+      list.scrollTo({ left, behavior: 'instant' });
+    }
+    sync();
+  }
+
   // Charts draw in once, when they come into view. Skipped for reduced motion.
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const lines = svg => svg.querySelectorAll('path.s1:not(.bar), path.s2:not(.bar)');
