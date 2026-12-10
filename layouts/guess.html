@@ -1,0 +1,33 @@
+{{ define "main" }}
+{{- /* Guess the verdict: the claim first, the answer after a pick. Nothing is stored or sent; the score lives in the page. */ -}}
+<header class="steel band">
+  <div class="wrap head-grid">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.summary }}<p class="lede">{{ . }}</p>{{ end }}
+  </div>
+</header>
+<div class="wrap guess-wrap" data-guess data-right-text="{{ i18n "guess_right" }}" data-wrong-text="{{ i18n "guess_wrong" }}">
+  <div class="prose">{{ .Content }}</div>
+  <p class="guess-score" data-guess-score hidden>{{ i18n "guess_score" }} <b data-guess-right>0</b> / <b data-guess-done>0</b></p>
+  <ol class="guess-list">
+  {{ range (where site.RegularPages "Section" "cases").ByDate.Reverse }}
+    <li class="guess-card" id="{{ .File.ContentBaseName }}" data-answer="{{ .Params.verdict }}">
+      <p class="guess-kicker">{{ i18n "guess_claim" }} · {{ .Params.market }}</p>
+      <p class="guess-claim">{{ .Params.claim }}</p>
+      <div class="guess-options" role="group" aria-label="{{ i18n "guess_pick" }}" hidden>
+        <span class="guess-ask">{{ i18n "guess_pick" }}</span>
+        {{ range $k := slice "REJECTED" "NO-EDGE" "INCONCLUSIVE" "PASSED" }}
+        <button type="button" class="guess-btn" data-pick="{{ $k }}">{{ partial "verdict-text.html" (dict "key" $k "field" "label") }}</button>
+        {{ end }}
+      </div>
+      <details class="guess-reveal">
+        <summary>{{ i18n "guess_show" }}</summary>
+        <p class="guess-result" data-guess-result tabindex="-1" hidden></p>
+        <p class="guess-answer">{{ partial "verdict-badge.html" .Params.verdict }} {{ .Params.verdict_line }}</p>
+        <a class="guess-read" href="{{ .RelPermalink }}">{{ i18n "guess_read" }}</a>
+      </details>
+    </li>
+  {{ end }}
+  </ol>
+</div>
+{{ end }}

@@ -45,7 +45,7 @@
 
 <section class="band steel ways">
   <div class="wrap ways-grid">
-    {{ range $i, $href := slice "checklist/" "plans/" "suggest/" }}{{ $n := add $i 1 }}
+    {{ range $w := slice (dict "href" "guess/" "n" 4) (dict "href" "checklist/" "n" 1) (dict "href" "plans/" "n" 2) (dict "href" "suggest/" "n" 3) }}{{ $href := $w.href }}{{ $n := $w.n }}
     <a class="way" href="{{ $href | relLangURL }}">
       <span class="way-kicker">{{ i18n (printf "way%d_kicker" $n) }}</span>
       <span class="way-title">{{ i18n (printf "way%d_title" $n) }}</span>

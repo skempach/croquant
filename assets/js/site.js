@@ -36,6 +36,39 @@
     update();
   }
 
+  // Guess the verdict: pick first, then the answer opens. The score lives only in this page.
+  const game = document.querySelector('[data-guess]');
+  if (game) {
+    const score = game.querySelector('[data-guess-score]');
+    const right = game.querySelector('[data-guess-right]');
+    const done = game.querySelector('[data-guess-done]');
+    let r = 0, d = 0;
+    for (const card of game.querySelectorAll('.guess-card')) {
+      const opts = card.querySelector('.guess-options');
+      const reveal = card.querySelector('.guess-reveal');
+      const result = card.querySelector('[data-guess-result]');
+      card.classList.add('is-playable');
+      opts.hidden = false;
+      for (const btn of opts.querySelectorAll('button')) {
+        btn.addEventListener('click', () => {
+          const ok = btn.dataset.pick === card.dataset.answer;
+          for (const b of opts.querySelectorAll('button')) {
+            b.disabled = true;
+            if (b.dataset.pick === card.dataset.answer) b.classList.add('is-answer');
+          }
+          btn.classList.add('is-picked');
+          result.textContent = ok ? game.dataset.rightText : game.dataset.wrongText;
+          result.classList.add(ok ? 'is-right' : 'is-wrong');
+          result.hidden = false;
+          reveal.open = true;
+          d += 1; if (ok) r += 1;
+          right.textContent = r; done.textContent = d; score.hidden = false;
+          result.focus({ preventScroll: true });
+        });
+      }
+    }
+  }
+
   // Latest-verdicts bar: arrows and faded edges when the pills overflow; the mouse wheel scrolls it sideways.
   for (const box of document.querySelectorAll('.tape-scroll')) {
     const list = box.querySelector('.tape-list');

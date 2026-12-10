@@ -247,7 +247,41 @@ figcaption { font-size: 14px; color: var(--ink-2); margin-top: 10px; }
 .way-title { font-family: var(--display); font-weight: 600; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15; }
 .way-title::after { content: " →"; color: var(--alarm); }
 .way-text { font-size: 15px; color: var(--ink-2); }
+.ways-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.way:first-child .way-kicker { color: var(--alarm); }
 @media (max-width: 860px) { .ways-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- guess the verdict ---------- */
+.guess-wrap { margin-top: 8px; padding-bottom: 56px; }
+.guess-wrap > * { max-width: 860px; }
+.guess-score { position: sticky; top: 72px; z-index: 5; display: inline-block; margin: 8px 0 18px; padding: 6px 14px; background: var(--pill-bg); color: var(--pill-ink); border-radius: 6px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.guess-score[hidden] { display: none; }
+.guess-result:focus { outline: none; }
+.guess-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; }
+.guess-card { background: var(--panel); border: 1px solid var(--rule); padding: 22px 24px; scroll-margin-top: 90px; }
+.guess-card:target { box-shadow: inset 4px 0 0 var(--alarm); }
+.guess-kicker { margin: 0 0 6px; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.guess-claim { margin: 0 0 16px; font-family: var(--display); font-size: 22px; line-height: 1.3; letter-spacing: -0.01em; }
+.guess-options { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 4px; }
+.guess-options[hidden] { display: none; }
+.guess-ask { font-size: 14px; font-weight: 600; margin-right: 4px; }
+.guess-btn { font: inherit; font-size: 13px; font-weight: 700; letter-spacing: .03em; padding: 8px 14px; border-radius: 6px; border: 1px solid var(--rule); background: var(--bg); color: var(--ink); cursor: pointer; transition: border-color .15s ease, transform .15s ease; }
+.guess-btn:hover:not(:disabled) { border-color: var(--ink); transform: translateY(-1px); }
+.guess-btn:focus-visible { outline: 2px solid var(--alarm); outline-offset: 2px; }
+.guess-btn:disabled { cursor: default; opacity: .45; }
+.guess-btn.is-picked { opacity: 1; border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.guess-btn.is-answer { opacity: 1; background: var(--pill-bg); color: var(--pill-ink); border-color: var(--pill-bg); }
+.guess-btn.is-answer::after { content: " ✓"; }
+.guess-reveal summary { cursor: pointer; font-size: 14px; font-weight: 600; margin-top: 8px; }
+.guess-card.is-playable .guess-reveal summary { display: none; }
+.guess-result { margin: 14px 0 0; font-family: var(--display); font-weight: 600; font-size: 20px; }
+.guess-result.is-right { color: var(--ink); }
+.guess-result.is-wrong { color: var(--alarm); }
+.guess-answer { margin: 10px 0 10px; line-height: 1.5; }
+.guess-answer .state { margin-right: 6px; }
+.guess-read { font-weight: 600; }
+.guess-read::after { content: " →"; color: var(--alarm); }
+@media print { .guess-options, .guess-score { display: none; } .guess-reveal { display: block; } }
 .button { display: inline-block; padding: 11px 18px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; border-radius: 6px; }
 .button:hover { background: var(--alarm-fill); color: #fff; }
 

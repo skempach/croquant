@@ -60,7 +60,7 @@
       </div>
     </div>
   </header>
-  {{ partial "verdict-tape.html" . }}
+  {{ if ne .Layout "guess" }}{{ partial "verdict-tape.html" . }}{{ end }}{{/* no spoilers on the guessing page */}}
   <main id="main">
     {{ block "main" . }}{{ end }}
   </main>
