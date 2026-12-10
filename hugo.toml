@@ -1,4 +1,4 @@
-baseURL = "https://skempach.github.io/croquant/"   # GitHub Pages; change if a custom domain is added
+baseURL = "https://croquant.org/"   # custom domain on GitHub Pages (DNS at Cloudflare)
 title = "CroQuant"
 enableRobotsTXT = true
 disableKinds = []

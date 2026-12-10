@@ -3,7 +3,7 @@ title: "Volume profile mean reversion: Sharpe 4 izgrađen na podacima iz kasnije
 date: 2026-12-09
 tested: 2026-09-30
 slug: volume-profile-look-ahead
-claim: "Uđi protiv breakouta iz jučerašnje value aree, s targetom na današnjem point of controlu (POC), i ostvari Sharpe ratio blizu 4."
+claim: "Uđi protiv breakouta iz jučerašnje value area, s targetom na današnjem point of controlu (POC), i ostvari Sharpe ratio blizu 4."
 verdict: REJECTED
 verdict_line: "0 od 12 verzija zarađuje nakon troškova. Profit iz rada dolazi od targeta koji koristi podatke iz kasnijeg dijela dana."
 summary: "Rad navodi Sharpe 3,98 za mean reversion pravilo temeljeno na volume profileu. Na MNQ futuresima verzija kojom se zaista može trgovati gubi novac u svih 12 testiranih verzija; verzija iz rada pobjeđuje samo zato što se njezin target računa iz cijelog dana, a pobjeđuje i na random walk podacima."
@@ -53,7 +53,7 @@ verzija) i kako svoj backtest provjeriti za istu grešku.
 Volume profile jedan je od najpopularnijih alata u intraday tradingu futuresima. Pokazuje koliko se
 volumena istrgovalo na svakoj cijeni. Cijena s najviše trgovanja je **point of control (POC)**, a pojas
 u kojem je oko 70 % volumena je **value area**, omeđena gornjom (VAH) i donjom granicom (VAL). Česta je
-ideja da se cijena koja izađe iz jučerašnje value aree obično u nju vraća.
+ideja da se cijena koja izađe iz jučerašnje value area obično u nju vraća.
 
 Samostalno objavljeni white paper od 13. lipnja 2026. pretvara tu ideju u pravilo i testira ga na pet
 godina SOL/USDT perpetual futuresa:

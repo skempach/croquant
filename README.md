@@ -2,7 +2,7 @@
 
 **Popular trading claims, tested with rules fixed before the test. Most of them fail.**
 
-🌐 **[skempach.github.io/croquant](https://skempach.github.io/croquant/)** · 🇭🇷 [Hrvatski](https://skempach.github.io/croquant/hr/)
+🌐 **[croquant.org](https://croquant.org/)** · 🇭🇷 [Hrvatski](https://croquant.org/hr/)
 
 Every week someone posts a strategy with a 70% win rate or a Sharpe ratio of 4. CroQuant tests
 claims like that properly: the plan is written down first, recent years of data stay sealed until
@@ -16,12 +16,12 @@ from the study.
 
 | Case | Verdict | What went wrong |
 |---|---|---|
-| [Twenty indicators from five SSRN papers, traded intraday](https://skempach.github.io/croquant/cases/ssrn-indicators-intraday/) | Rejected | 60 tries, none passed; the best-looking group lost money on sealed years ([multiple testing](https://skempach.github.io/croquant/failure-modes/multiple-testing/)) |
-| [Volume profile mean reversion](https://skempach.github.io/croquant/cases/volume-profile-look-ahead/) | Rejected | The backtest's target used data from later in the day ([look-ahead bias](https://skempach.github.io/croquant/failure-modes/look-ahead/)) |
-| [Overnight high gets touched 80% of the time](https://skempach.github.io/croquant/cases/onbox-overnight-high/) | No edge | True, but so is any level at the same distance ([base-rate illusion](https://skempach.github.io/croquant/failure-modes/base-rate/)) |
-| [Opening-range breakout with a 5-point trailing stop](https://skempach.github.io/croquant/cases/orb-trailing-stop/) | Rejected | 1-minute bars invented the profit; real ticks erased it ([bar-resolution artifact](https://skempach.github.io/croquant/failure-modes/bar-resolution/)) |
+| [Twenty indicators from five SSRN papers, traded intraday](https://croquant.org/cases/ssrn-indicators-intraday/) | Rejected | 60 tries, none passed; the best-looking group lost money on sealed years ([multiple testing](https://croquant.org/failure-modes/multiple-testing/)) |
+| [Volume profile mean reversion](https://croquant.org/cases/volume-profile-look-ahead/) | Rejected | The backtest's target used data from later in the day ([look-ahead bias](https://croquant.org/failure-modes/look-ahead/)) |
+| [Overnight high gets touched 80% of the time](https://croquant.org/cases/onbox-overnight-high/) | No edge | True, but so is any level at the same distance ([base-rate illusion](https://croquant.org/failure-modes/base-rate/)) |
+| [Opening-range breakout with a 5-point trailing stop](https://croquant.org/cases/orb-trailing-stop/) | Rejected | 1-minute bars invented the profit; real ticks erased it ([bar-resolution artifact](https://croquant.org/failure-modes/bar-resolution/)) |
 
-Want your own backtest checked? Start with the [ten-question checklist](https://skempach.github.io/croquant/checklist/).
+Want your own backtest checked? Start with the [ten-question checklist](https://croquant.org/checklist/).
 
 ## Suggest a claim
 
@@ -32,7 +32,7 @@ with the rule, the number claimed and a public link to where it was claimed. Cro
 
 Everything here is research and education, not investment advice and not a trading signal. A
 "passed" verdict means "survived these tests on this data", not "trade this". See the
-[full disclaimer](https://skempach.github.io/croquant/disclaimer/).
+[full disclaimer](https://croquant.org/disclaimer/).
 
 ## What is in this repository
 
